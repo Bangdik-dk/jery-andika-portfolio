@@ -648,6 +648,152 @@
             background: var(--accent-light);
         }
 
+        /* GitHub Sync & Export Buttons */
+        .auto-sync-toggle {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 12px;
+            background: #EFF6FF;
+            color: #1E3A8A;
+            border: 1px solid #BFDBFE;
+            border-radius: 8px;
+            font-size: 12.5px;
+            font-weight: 600;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .auto-sync-toggle input {
+            width: 15px;
+            height: 15px;
+            accent-color: #10B981;
+            cursor: pointer;
+        }
+
+        .btn-github-sync {
+            padding: 9px 16px;
+            background: #183860;
+            color: #FFFFFF;
+            border: 1px solid var(--accent);
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s;
+        }
+
+        .btn-github-sync:hover {
+            background: var(--accent);
+            color: var(--primary);
+        }
+
+        .btn-github-sync.connected {
+            border-color: #10B981;
+            color: #065F46;
+            background: #D1FAE5;
+        }
+
+        .btn-download-json {
+            padding: 9px 16px;
+            background: #FFFFFF;
+            color: var(--primary);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s;
+        }
+
+        .btn-download-json:hover {
+            background: #F1F5F9;
+            border-color: var(--primary);
+        }
+
+        /* GitHub Modal Backdrop & Dialog */
+        .github-modal-backdrop {
+            position: fixed;
+            inset: 0;
+            background: rgba(16, 39, 70, 0.85);
+            z-index: 9999;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            backdrop-filter: blur(4px);
+        }
+
+        .github-modal-backdrop.active {
+            display: flex;
+        }
+
+        .github-modal-card {
+            background: #FFFFFF;
+            border-radius: 16px;
+            max-width: 600px;
+            width: 100%;
+            overflow: hidden;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+            animation: modalFadeIn 0.3s ease;
+        }
+
+        .github-modal-header {
+            padding: 18px 24px;
+            background: var(--primary);
+            color: #FFFFFF;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .github-modal-header h3 {
+            font-size: 16px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .github-modal-close {
+            background: none;
+            border: none;
+            color: rgba(255, 255, 255, 0.7);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 4px;
+            border-radius: 6px;
+            transition: 0.2s;
+        }
+
+        .github-modal-close:hover {
+            color: #FFFFFF;
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .github-modal-body {
+            padding: 24px;
+            max-height: 75vh;
+            overflow-y: auto;
+        }
+
+        .github-modal-footer {
+            padding: 16px 24px;
+            border-top: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #FAFAFC;
+        }
+
         @media (max-width: 900px) {
             .sidebar {
                 width: 70px;
@@ -702,9 +848,21 @@
         <header class="top-header">
             <h1 id="page-title">Logo & Branding Management</h1>
             <div class="header-actions">
+                <label id="localAutoSyncWrap" class="auto-sync-toggle" style="display:none;" title="Otomatis commit & push ke GitHub saat klik Simpan Perubahan">
+                    <input type="checkbox" id="chkLocalAutoPush" checked>
+                    <span>Auto-Push GitHub</span>
+                </label>
+                <button type="button" class="btn-github-sync" id="btnOpenGitHubModal" title="Pengaturan Koneksi GitHub (Auto-Update Tanpa Localhost)">
+                    <i data-lucide="github"></i>
+                    <span id="github-sync-label">Hubungkan GitHub</span>
+                </button>
+                <button type="button" class="btn-download-json" id="btnExportJson" title="Unduh File Cadangan data.json">
+                    <i data-lucide="download"></i>
+                    <span>Unduh data.json</span>
+                </button>
                 <button class="btn-save-all" id="btnSaveData">
                     <i data-lucide="save"></i>
-                    <span>Simpan Perubahan</span>
+                    <span id="btn-save-text">Simpan Perubahan</span>
                 </button>
             </div>
         </header>
@@ -1152,6 +1310,67 @@
 
     <!-- Toast Notification -->
     <div id="toast" class="toast">Data berhasil disimpan!</div>
+
+    <!-- GitHub Serverless Token Modal -->
+    <div id="githubModal" class="github-modal-backdrop">
+        <div class="github-modal-card">
+            <div class="github-modal-header">
+                <h3><i data-lucide="github"></i> <span>Koneksi Otomatis GitHub (Direct Update)</span></h3>
+                <button type="button" class="github-modal-close" onclick="closeGitHubModal()"><i data-lucide="x"></i></button>
+            </div>
+            <div class="github-modal-body">
+                <p style="font-size:13px; color:var(--text-muted); margin-bottom:16px; line-height:1.6;">
+                    Jika Anda mengedit lewat <strong>localhost</strong> (<code>npm run dev</code>), perubahan sudah otomatis di-push ke GitHub saat centang <strong>Auto-Push GitHub</strong> aktif.<br><br>
+                    Jika ingin mengedit <strong>langsung dari website live GitHub Pages</strong> (tanpa menyalakan localhost), tempelkan <strong>Personal Access Token (PAT)</strong> akun GitHub <code>Bangdik-dk</code> di bawah ini:
+                </p>
+
+                <div class="form-group" style="margin-bottom:14px;">
+                    <label style="font-size:12px; font-weight:700; color:var(--primary);">Repository Target</label>
+                    <input type="text" id="github_repo_input" value="Bangdik-dk/jery-andika-portfolio" readonly style="background:#F1F5F9; cursor:not-allowed; font-weight:600; color:#334155;">
+                </div>
+
+                <div class="form-group" style="margin-bottom:14px;">
+                    <label style="font-size:12px; font-weight:700; color:var(--primary);">GitHub Personal Access Token (PAT)</label>
+                    <div style="position:relative; display:flex; align-items:center;">
+                        <input type="password" id="github_token_input" placeholder="Contoh: ghp_xxxxxxxxxxxxxxxxxxxx" style="width:100%; padding-right:45px; font-family:monospace;">
+                        <button type="button" onclick="toggleTokenVisibility()" style="position:absolute; right:10px; background:none; border:none; cursor:pointer; color:var(--text-muted); display:flex; align-items:center;">
+                            <i data-lucide="eye" id="token_eye_icon" style="width:18px; height:18px;"></i>
+                        </button>
+                    </div>
+                    <p style="font-size:11px; color:var(--text-muted); margin-top:5px;">
+                        Token hanya disimpan di browser Anda sendiri (LocalStorage) dan tidak pernah disimpan di kode GitHub.
+                    </p>
+                </div>
+
+                <div style="background:#EFF6FF; border:1px solid #BFDBFE; border-radius:10px; padding:14px; margin-bottom:16px; font-size:12px; color:#1E40AF; line-height:1.6;">
+                    <strong style="display:flex; align-items:center; gap:6px; margin-bottom:6px; font-size:12.5px;">
+                        <i data-lucide="help-circle" style="width:16px; height:16px;"></i> Cara Membuat Token GitHub (1 Menit):
+                    </strong>
+                    <ol style="margin-left:18px; margin-top:4px;">
+                        <li>Pastikan sedang login sebagai <code>Bangdik-dk</code>, lalu buka <a href="https://github.com/settings/tokens/new" target="_blank" style="color:#2563EB; font-weight:700; text-decoration:underline;">github.com/settings/tokens/new</a></li>
+                        <li>Isi <strong>Note</strong>: misalnya <code>Jery Portfolio CMS</code></li>
+                        <li>Centang scope <strong>repo</strong> (Full control of private repositories)</li>
+                        <li>Klik <strong>Generate token</strong>, salin tokennya, lalu tempel di kotak di atas.</li>
+                    </ol>
+                </div>
+
+                <div id="github_test_status" style="font-size:12.5px; padding:10px 14px; border-radius:8px; display:none; margin-bottom:10px;"></div>
+            </div>
+            <div class="github-modal-footer">
+                <button type="button" class="btn-upload" style="color:var(--danger); border-color:#FCA5A5;" onclick="clearGitHubToken()">
+                    <i data-lucide="trash-2"></i> Hapus Token
+                </button>
+                <div style="display:flex; gap:10px;">
+                    <button type="button" class="btn-upload" onclick="testGitHubConnection()">
+                        <i data-lucide="check-circle"></i> Test Koneksi
+                    </button>
+                    <button type="button" class="btn-save-all" style="padding:9px 18px;" onclick="saveGitHubToken()">
+                        <i data-lucide="save"></i> Simpan Token
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <!-- Image Cropper & Fit Modal -->
     <div id="cropModal" class="crop-modal-backdrop">
@@ -2017,6 +2236,8 @@
             reader.readAsDataURL(file);
         }
 
+        let pendingCvUpload = null;
+
         async function handleCvUpload(input) {
             if (!input.files || !input.files[0]) return;
             const file = input.files[0];
@@ -2033,6 +2254,7 @@
                     });
                     const resData = await res.json();
                     if (resData.success) {
+                        pendingCvUpload = null;
                         document.getElementById('cv_pdfPath').value = resData.url;
                         if (!currentData.cv) currentData.cv = {};
                         currentData.cv.pdfPath = resData.url;
@@ -2041,10 +2263,11 @@
                     }
                 } catch (e) {}
 
+                pendingCvUpload = { filename, dataUrl: base64Data };
                 document.getElementById('cv_pdfPath').value = 'assets/docs/' + filename;
                 if (!currentData.cv) currentData.cv = {};
                 currentData.cv.pdfPath = 'assets/docs/' + filename;
-                showToast('File CV dipilih! Klik Simpan Perubahan.');
+                showToast('File CV siap diunggah! Klik Simpan Perubahan.');
             };
             reader.readAsDataURL(file);
         }
@@ -2104,7 +2327,261 @@
             showToast('Logo dihapus! Inisial default (JA) aktif. Klik "Simpan Perubahan" untuk menyimpan ke website.', 'info');
         }
 
-        // Save All Changes
+        // ============================================================
+        // GITHUB AUTO-SYNC (Localhost Auto-Push + Serverless REST API)
+        // ============================================================
+        const GITHUB_REPO = "Bangdik-dk/jery-andika-portfolio";
+        let hasLocalDevServer = false;
+
+        function getGitHubToken() {
+            return (localStorage.getItem('jery_github_token') || '').trim();
+        }
+
+        async function detectLocalDevServer() {
+            try {
+                const res = await fetch('/api/git-status');
+                if (res.ok) {
+                    const info = await res.json();
+                    if (info && info.ok) {
+                        hasLocalDevServer = true;
+                        const wrap = document.getElementById('localAutoSyncWrap');
+                        if (wrap) wrap.style.display = 'inline-flex';
+                    }
+                }
+            } catch (e) {
+                hasLocalDevServer = false;
+            }
+            updateGitHubStatusBadge();
+        }
+
+        function updateGitHubStatusBadge() {
+            const token = getGitHubToken();
+            const btn = document.getElementById('btnOpenGitHubModal');
+            const label = document.getElementById('github-sync-label');
+            if (!btn || !label) return;
+
+            if (hasLocalDevServer) {
+                btn.classList.add('connected');
+                label.textContent = 'Git Local: Terhubung';
+                btn.title = 'Mode Localhost aktif: Klik Simpan Perubahan akan otomatis push ke Bangdik-dk/jery-andika-portfolio.';
+            } else if (token) {
+                btn.classList.add('connected');
+                label.textContent = 'Server GitHub: Terhubung';
+                btn.title = 'Terhubung ke GitHub (@Bangdik-dk). Klik untuk kelola token.';
+            } else {
+                btn.classList.remove('connected');
+                label.textContent = 'Hubungkan GitHub';
+                btn.title = 'Hubungkan GitHub Personal Access Token untuk simpan langsung tanpa localhost.';
+            }
+        }
+
+        function openGitHubModal() {
+            const modal = document.getElementById('githubModal');
+            const tokenInput = document.getElementById('github_token_input');
+            const statusDiv = document.getElementById('github_test_status');
+            if (tokenInput) tokenInput.value = getGitHubToken();
+            if (statusDiv) {
+                statusDiv.style.display = 'none';
+                statusDiv.textContent = '';
+            }
+            if (modal) modal.classList.add('active');
+            if (typeof lucide !== 'undefined') lucide.createIcons();
+        }
+
+        function closeGitHubModal() {
+            const modal = document.getElementById('githubModal');
+            if (modal) modal.classList.remove('active');
+        }
+
+        function toggleTokenVisibility() {
+            const input = document.getElementById('github_token_input');
+            const icon = document.getElementById('token_eye_icon');
+            if (!input) return;
+            if (input.type === 'password') {
+                input.type = 'text';
+                if (icon) icon.setAttribute('data-lucide', 'eye-off');
+            } else {
+                input.type = 'password';
+                if (icon) icon.setAttribute('data-lucide', 'eye');
+            }
+            if (typeof lucide !== 'undefined') lucide.createIcons();
+        }
+
+        function saveGitHubToken() {
+            const input = document.getElementById('github_token_input');
+            const token = (input ? input.value : '').trim();
+            if (!token) {
+                showToast('Silakan masukkan token GitHub terlebih dahulu.');
+                return;
+            }
+            localStorage.setItem('jery_github_token', token);
+            updateGitHubStatusBadge();
+            showToast('Token GitHub berhasil disimpan! Siap update otomatis ke GitHub.');
+            closeGitHubModal();
+        }
+
+        function clearGitHubToken() {
+            if (confirm('Yakin ingin menghapus koneksi Token GitHub dari browser ini?')) {
+                localStorage.removeItem('jery_github_token');
+                const input = document.getElementById('github_token_input');
+                if (input) input.value = '';
+                updateGitHubStatusBadge();
+                showToast('Token GitHub telah dihapus.');
+                closeGitHubModal();
+            }
+        }
+
+        async function testGitHubConnection() {
+            const input = document.getElementById('github_token_input');
+            const token = (input ? input.value : '').trim() || getGitHubToken();
+            const statusDiv = document.getElementById('github_test_status');
+            if (!statusDiv) return;
+
+            if (!token) {
+                statusDiv.style.display = 'block';
+                statusDiv.style.background = '#FEE2E2';
+                statusDiv.style.color = '#B91C1C';
+                statusDiv.textContent = 'Masukkan token terlebih dahulu untuk menguji koneksi.';
+                return;
+            }
+
+            statusDiv.style.display = 'block';
+            statusDiv.style.background = '#EFF6FF';
+            statusDiv.style.color = '#1E40AF';
+            statusDiv.textContent = 'Sedang menguji koneksi ke repository GitHub...';
+
+            try {
+                const res = await fetch(`https://api.github.com/repos/${GITHUB_REPO}`, {
+                    headers: {
+                        'Authorization': `token ${token}`,
+                        'Accept': 'application/vnd.github.v3+json'
+                    }
+                });
+                if (res.ok) {
+                    const data = await res.json();
+                    statusDiv.style.background = '#D1FAE5';
+                    statusDiv.style.color = '#065F46';
+                    statusDiv.innerHTML = `<strong>Koneksi Berhasil!</strong><br>Terhubung ke <code>${data.full_name}</code> (Akses: ${data.permissions && data.permissions.push ? 'Push OK' : 'Baca Saja'}).`;
+                } else {
+                    statusDiv.style.background = '#FEE2E2';
+                    statusDiv.style.color = '#B91C1C';
+                    statusDiv.textContent = `Gagal terhubung (HTTP ${res.status}). Pastikan token valid dan memiliki izin repo.`;
+                }
+            } catch (err) {
+                statusDiv.style.background = '#FEE2E2';
+                statusDiv.style.color = '#B91C1C';
+                statusDiv.textContent = 'Terjadi kesalahan jaringan saat menghubungi GitHub API.';
+            }
+        }
+
+        async function uploadBase64FileToGitHub(token, dataUrl, targetPath, commitMsg) {
+            const commaIdx = (dataUrl || '').indexOf(',');
+            if (commaIdx === -1) return null;
+            const cleanBase64 = dataUrl.substring(commaIdx + 1);
+
+            let sha = null;
+            try {
+                const checkRes = await fetch(`https://api.github.com/repos/${GITHUB_REPO}/contents/${targetPath}?ref=main&t=${Date.now()}`, {
+                    headers: {
+                        'Authorization': `token ${token}`,
+                        'Accept': 'application/vnd.github.v3+json'
+                    }
+                });
+                if (checkRes.ok) {
+                    const existing = await checkRes.json();
+                    sha = existing.sha;
+                }
+            } catch (e) {}
+
+            const body = {
+                message: commitMsg || `feat(cms): upload ${targetPath}`,
+                content: cleanBase64,
+                branch: 'main'
+            };
+            if (sha) body.sha = sha;
+
+            const res = await fetch(`https://api.github.com/repos/${GITHUB_REPO}/contents/${targetPath}`, {
+                method: 'PUT',
+                headers: {
+                    'Authorization': `token ${token}`,
+                    'Accept': 'application/vnd.github.v3+json',
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(body)
+            });
+            return res.ok ? targetPath : null;
+        }
+
+        async function uploadBase64ImageToGitHub(token, base64DataUrl, nameHint = 'item') {
+            if (!base64DataUrl || !base64DataUrl.startsWith('data:image/')) return base64DataUrl;
+            let ext = 'jpg';
+            if (base64DataUrl.includes('image/png')) ext = 'png';
+            else if (base64DataUrl.includes('image/svg')) ext = 'svg';
+            else if (base64DataUrl.includes('image/webp')) ext = 'webp';
+
+            const cleanHint = (nameHint || 'item').toLowerCase().replace(/[^a-z0-9]/g, '_').substring(0, 20);
+            const fileName = `item_${Date.now()}_${cleanHint}.${ext}`;
+            const targetPath = `assets/img/${fileName}`;
+            const uploaded = await uploadBase64FileToGitHub(token, base64DataUrl, targetPath, `feat(cms): upload image ${fileName}`);
+            return uploaded || base64DataUrl;
+        }
+
+        async function commitSiteDataToGitHub(token, siteData) {
+            let sha = null;
+            try {
+                const resGet = await fetch(`https://api.github.com/repos/${GITHUB_REPO}/contents/assets/data.json?ref=main&t=${Date.now()}`, {
+                    headers: {
+                        'Authorization': `token ${token}`,
+                        'Accept': 'application/vnd.github.v3+json'
+                    }
+                });
+                if (resGet.ok) {
+                    const dataGet = await resGet.json();
+                    sha = dataGet.sha;
+                }
+            } catch (e) {}
+
+            const jsonStr = JSON.stringify(siteData, null, 2);
+            const utf8Bytes = new TextEncoder().encode(jsonStr);
+            let binary = '';
+            for (let i = 0; i < utf8Bytes.length; i++) {
+                binary += String.fromCharCode(utf8Bytes[i]);
+            }
+            const base64Content = btoa(binary);
+
+            const payload = {
+                message: 'chore(cms): update portfolio data via Admin Panel',
+                content: base64Content,
+                branch: 'main'
+            };
+            if (sha) payload.sha = sha;
+
+            return fetch(`https://api.github.com/repos/${GITHUB_REPO}/contents/assets/data.json`, {
+                method: 'PUT',
+                headers: {
+                    'Authorization': `token ${token}`,
+                    'Accept': 'application/vnd.github.v3+json',
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(payload)
+            });
+        }
+
+        function exportDataJson() {
+            ensureDataStructure();
+            const blob = new Blob([JSON.stringify(currentData, null, 2)], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'data.json';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            showToast('File data.json berhasil diunduh!');
+        }
+
+        // Save All Changes (Auto-Sync to GitHub)
         document.getElementById('btnSaveData').addEventListener('click', async () => {
             ensureDataStructure();
 
@@ -2157,23 +2634,115 @@
             if (!currentData.cv) currentData.cv = {};
             currentData.cv.pdfPath = document.getElementById('cv_pdfPath').value;
 
-            // Save to LocalStorage for fallback
-            localStorage.setItem('jery_portfolio_data', JSON.stringify(currentData));
-
-            // Save to Backend API
+            // Save to LocalStorage for instant preview (ignore quota if large base64 images are pending upload)
             try {
-                const res = await fetch('/api/data', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify(currentData)
-                });
-                if (res.ok) {
-                    showToast('Semua perubahan berhasil disimpan secara permanen!');
+                localStorage.setItem('jery_portfolio_data', JSON.stringify(currentData));
+            } catch (e) {}
+
+            const saveBtn = document.getElementById('btnSaveData');
+            const saveText = document.getElementById('btn-save-text');
+            if (saveBtn) saveBtn.disabled = true;
+            if (saveText) saveText.textContent = 'Menyimpan...';
+
+            try {
+                // Mode 1: Localhost dev-server.js (Auto-save + optional auto git commit & push)
+                if (hasLocalDevServer) {
+                    const autoPush = document.getElementById('chkLocalAutoPush')?.checked;
+                    if (autoPush && saveText) saveText.textContent = 'Push ke GitHub...';
+                    const res = await fetch(`/api/data${autoPush ? '?sync=1' : ''}`, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(currentData)
+                    });
+                    if (res.ok) {
+                        const resData = await res.json();
+                        if (autoPush && resData.githubSynced) {
+                            showToast('✅ Tersimpan & otomatis ter-push ke GitHub! Website live segera terupdate.');
+                        } else if (autoPush && resData.githubError) {
+                            showToast('Tersimpan lokal, gagal auto-push: ' + resData.githubError);
+                        } else {
+                            showToast('Semua perubahan berhasil disimpan secara lokal!');
+                        }
+                    } else {
+                        showToast('Tersimpan di penyimpanan lokal browser!');
+                    }
+                    return;
+                }
+
+                // Mode 2: Serverless GitHub Pages Admin via Personal Access Token
+                const token = getGitHubToken();
+                if (token) {
+                    if (saveText) saveText.textContent = 'Mengunggah ke GitHub...';
+                    showToast('Menyimpan perubahan langsung ke server GitHub...');
+
+                    if (currentData.hero.portraitImage && currentData.hero.portraitImage.startsWith('data:image/')) {
+                        currentData.hero.portraitImage = await uploadBase64ImageToGitHub(token, currentData.hero.portraitImage, 'portrait_hero');
+                        document.getElementById('hero_portraitImage').value = currentData.hero.portraitImage;
+                    }
+                    if (currentData.about.aboutImage && currentData.about.aboutImage.startsWith('data:image/')) {
+                        currentData.about.aboutImage = await uploadBase64ImageToGitHub(token, currentData.about.aboutImage, 'portrait_about');
+                        document.getElementById('about_aboutImage').value = currentData.about.aboutImage;
+                    }
+                    if (currentData.branding.logoUrl && currentData.branding.logoUrl.startsWith('data:image/')) {
+                        currentData.branding.logoUrl = await uploadBase64ImageToGitHub(token, currentData.branding.logoUrl, 'brand_logo');
+                        document.getElementById('branding_logoUrl').value = currentData.branding.logoUrl;
+                    }
+                    if (Array.isArray(currentData.gallery)) {
+                        for (let g of currentData.gallery) {
+                            if (g.image && g.image.startsWith('data:image/')) {
+                                g.image = await uploadBase64ImageToGitHub(token, g.image, g.title || 'gallery');
+                            }
+                        }
+                    }
+                    if (currentData.experience && Array.isArray(currentData.experience.activities)) {
+                        for (let a of currentData.experience.activities) {
+                            if (a.image && a.image.startsWith('data:image/')) {
+                                a.image = await uploadBase64ImageToGitHub(token, a.image, a.title || 'activity');
+                            }
+                        }
+                    }
+                    if (Array.isArray(currentData.certificates)) {
+                        for (let c of currentData.certificates) {
+                            if (c.image && c.image.startsWith('data:image/')) {
+                                c.image = await uploadBase64ImageToGitHub(token, c.image, c.title || 'certificate');
+                            }
+                        }
+                    }
+                    if (Array.isArray(currentData.projects)) {
+                        for (let p of currentData.projects) {
+                            if (p.image && p.image.startsWith('data:image/')) {
+                                p.image = await uploadBase64ImageToGitHub(token, p.image, p.title || 'project');
+                            }
+                        }
+                    }
+                    if (pendingCvUpload && pendingCvUpload.dataUrl) {
+                        const pdfPath = `assets/docs/${pendingCvUpload.filename}`;
+                        const uploadedPdf = await uploadBase64FileToGitHub(token, pendingCvUpload.dataUrl, pdfPath, `feat(cms): upload CV ${pendingCvUpload.filename}`);
+                        if (uploadedPdf) {
+                            currentData.cv.pdfPath = uploadedPdf;
+                            document.getElementById('cv_pdfPath').value = uploadedPdf;
+                            pendingCvUpload = null;
+                        }
+                    }
+
+                    try {
+                        localStorage.setItem('jery_portfolio_data', JSON.stringify(currentData));
+                    } catch (e) {}
+                    const resGitHub = await commitSiteDataToGitHub(token, currentData);
+                    if (resGitHub.ok) {
+                        showToast('✅ Berhasil disimpan ke GitHub! Website live terupdate otomatis.');
+                    } else {
+                        showToast(`Gagal commit ke GitHub (${resGitHub.status}). Data tersimpan di browser.`);
+                    }
                 } else {
-                    showToast('Tersimpan di penyimpanan lokal browser!');
+                    showToast('Tersimpan di browser! Hubungkan Token GitHub agar otomatis update ke server.');
+                    setTimeout(openGitHubModal, 600);
                 }
             } catch (err) {
-                showToast('Tersimpan di penyimpanan lokal browser!');
+                showToast('Gagal sinkronisasi ke GitHub. Data tetap aman tersimpan di browser.');
+            } finally {
+                if (saveBtn) saveBtn.disabled = false;
+                if (saveText) saveText.textContent = 'Simpan Perubahan';
             }
         });
 
@@ -2183,7 +2752,7 @@
             toast.style.display = 'block';
             setTimeout(() => {
                 toast.style.display = 'none';
-            }, 3500);
+            }, 4000);
         }
 
         // Tab Switching
@@ -2199,8 +2768,14 @@
             });
         });
 
+        document.getElementById('btnOpenGitHubModal').addEventListener('click', openGitHubModal);
+        document.getElementById('btnExportJson').addEventListener('click', exportDataJson);
+
         // Initialize on load
-        window.addEventListener('DOMContentLoaded', loadSiteData);
+        window.addEventListener('DOMContentLoaded', () => {
+            loadSiteData();
+            detectLocalDevServer();
+        });
     </script>
 </body>
 </html>

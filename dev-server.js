@@ -1,10 +1,60 @@
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
+const { execFile } = require('child_process');
 
 const PORT = process.env.PORT || 3000;
 const BASE_DIR = __dirname;
 const DATA_FILE = path.join(BASE_DIR, 'assets', 'data.json');
+
+function runGit(args) {
+  return new Promise((resolve, reject) => {
+    execFile('git', args, { cwd: BASE_DIR, windowsHide: true }, (err, stdout, stderr) => {
+      if (err) {
+        const msg = (stderr || stdout || err.message || '').trim();
+        return reject(new Error(msg));
+      }
+      resolve((stdout || '').trim());
+    });
+  });
+}
+
+let gitSyncQueue = Promise.resolve();
+function syncToGitHub(commitMsg = 'chore(cms): update portfolio data via Admin Panel') {
+  const task = gitSyncQueue.then(async () => {
+    const status = await runGit(['status', '--porcelain']);
+    const branch = (await runGit(['rev-parse', '--abbrev-ref', 'HEAD'])) || 'main';
+    if (!status) {
+      return { synced: true, changed: false, branch, message: 'Tidak ada perubahan baru untuk di-push.' };
+    }
+
+    await runGit(['add', '-A']);
+    try {
+      await runGit(['commit', '-m', commitMsg]);
+    } catch (commitErr) {
+      if (!/nothing to commit/i.test(commitErr.message)) {
+        throw commitErr;
+      }
+    }
+
+    try {
+      await runGit(['push', '-u', 'origin', branch]);
+    } catch (pushErr) {
+      if (/rejected|fetch first|non-fast-forward/i.test(pushErr.message)) {
+        await runGit(['pull', '--rebase', '-X', 'ours', 'origin', branch]);
+        await runGit(['push', '-u', 'origin', branch]);
+      } else {
+        throw pushErr;
+      }
+    }
+
+    console.log(`[GitHub Sync] Pushed changes to origin/${branch}`);
+    return { synced: true, changed: true, branch, message: `Berhasil commit & push ke GitHub (origin/${branch})!` };
+  });
+
+  gitSyncQueue = task.catch(() => {});
+  return task;
+}
 
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
@@ -186,6 +236,36 @@ const server = http.createServer((req, res) => {
     return;
   }
 
+  if (pathname === '/api/git-status' && req.method === 'GET') {
+    (async () => {
+      try {
+        const remote = await runGit(['remote', 'get-url', 'origin']);
+        const branch = (await runGit(['rev-parse', '--abbrev-ref', 'HEAD'])) || 'main';
+        const status = await runGit(['status', '--porcelain']);
+        res.writeHead(200, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ ok: true, remote, branch, dirty: Boolean(status) }));
+      } catch (e) {
+        res.writeHead(200, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ ok: false, error: e.message }));
+      }
+    })();
+    return;
+  }
+
+  if (pathname === '/api/git-sync' && req.method === 'POST') {
+    syncToGitHub('chore(cms): sync portfolio updates to GitHub')
+      .then(result => {
+        res.writeHead(200, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ success: true, ...result }));
+      })
+      .catch(err => {
+        console.error('[GitHub Sync Error]', err.message);
+        res.writeHead(500, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ success: false, error: err.message }));
+      });
+    return;
+  }
+
   if (pathname === '/api/data') {
     if (req.method === 'GET') {
       fs.readFile(DATA_FILE, 'utf-8', (err, data) => {
@@ -199,19 +279,42 @@ const server = http.createServer((req, res) => {
       });
       return;
     } else if (req.method === 'POST') {
+      const shouldSync = parsedUrl.searchParams.get('sync') === '1';
       let body = '';
       req.on('data', chunk => body += chunk);
       req.on('end', () => {
         try {
           const parsed = JSON.parse(body);
-          fs.writeFile(DATA_FILE, JSON.stringify(parsed, null, 2), 'utf-8', err => {
+          fs.writeFile(DATA_FILE, JSON.stringify(parsed, null, 2), 'utf-8', async err => {
             if (err) {
               res.writeHead(500, { 'Content-Type': 'application/json' });
               res.end(JSON.stringify({ error: 'Gagal menyimpan data' }));
               return;
             }
-            res.writeHead(200, { 'Content-Type': 'application/json' });
-            res.end(JSON.stringify({ success: true, message: 'Data berhasil disimpan!' }));
+            if (!shouldSync) {
+              res.writeHead(200, { 'Content-Type': 'application/json' });
+              res.end(JSON.stringify({ success: true, githubSynced: false, message: 'Data berhasil disimpan di lokal!' }));
+              return;
+            }
+            try {
+              const syncResult = await syncToGitHub();
+              res.writeHead(200, { 'Content-Type': 'application/json' });
+              res.end(JSON.stringify({
+                success: true,
+                githubSynced: true,
+                githubChanged: syncResult.changed,
+                message: syncResult.message
+              }));
+            } catch (syncErr) {
+              console.error('[GitHub Auto-Sync Warning]', syncErr.message);
+              res.writeHead(200, { 'Content-Type': 'application/json' });
+              res.end(JSON.stringify({
+                success: true,
+                githubSynced: false,
+                githubError: syncErr.message,
+                message: 'Data tersimpan di lokal, tetapi gagal auto-push ke GitHub.'
+              }));
+            }
           });
         } catch (e) {
           res.writeHead(400, { 'Content-Type': 'application/json' });
