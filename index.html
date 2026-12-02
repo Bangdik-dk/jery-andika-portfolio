@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jery Andika – Executive Portfolio & CV.">
+    <meta name="keywords" content="Jery Andika, Portfolio, CV">
+    <meta name="author" content="Jery Andika">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Jery Andika – Executive Portfolio & CV">
+    <meta property="og:description" content="Portofolio Profesional & Curriculum Vitae Jery Andika">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/img/hero-portrait.svg">
+
+    <title>Jery Andika – Executive Portfolio & CV</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress"></div>
+
+    <!-- ============================================
+         NAVIGATION BAR
+    ============================================= -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a class="nav-logo" href="#home" title="Jery Andika" aria-label="Jery Andika Logo">
+                <div class="nav-logo-badge" id="nav-logo-badge">JA</div>
+                <img id="nav-custom-logo" class="nav-custom-logo" src="" alt="Jery Andika Logo">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home" data-i18n="nav.home">Beranda</a></li>
+                <li><a href="#about" data-i18n="nav.about">Tentang</a></li>
+                <li><a href="#education" data-i18n="nav.education">Pendidikan</a></li>
+                <li><a href="#experience" data-i18n="nav.experience">Pengalaman</a></li>
+                <li><a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a></li>
+                <li><a href="#certificates" data-i18n="nav.certificates">Sertifikat</a></li>
+                <li><a href="#organizations" data-i18n="nav.leadership">Organisasi</a></li>
+                <li><a href="#achievements" data-i18n="nav.honors">Prestasi</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Kontak</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Dual Language Switcher (ID / EN) -->
+                <div class="lang-switch-group" title="Pilih Bahasa / Choose Language">
+                    <button class="lang-btn active" data-lang="id" aria-label="Bahasa Indonesia">ID</button>
+                    <span class="lang-divider">|</span>
+                    <button class="lang-btn" data-lang="en" aria-label="English">EN</button>
+                </div>
+
+                <!-- Theme Toggle (Dark/Light) -->
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle theme" title="Toggle Dark/Light Mode">
+                    <i data-lucide="moon"></i>
+                </button>
+
+                <!-- Download CV CTA -->
+                <a href="#cv-download" class="nav-cta cv-download-link">
+                    <i data-lucide="download"></i>
+                    <span data-i18n="nav.download_cv">Unduh CV</span>
+                </a>
+
+                <!-- Mobile Menu Button -->
+                <button class="nav-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         HERO SECTION
+    ============================================= -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="hero-grid-pattern"></div>
+            <div class="hero-glow-orb-1"></div>
+            <div class="hero-glow-orb-2"></div>
+        </div>
+
+        <div class="container hero-content">
+            <div class="hero-text">
+                <!-- Availability Status Badge -->
+                <div class="status-badge">
+                    <span class="status-dot"></span>
+                    <span data-i18n="hero.status">Tersedia untuk Peluang Profesional</span>
+                </div>
+
+                <span class="hero-greeting" data-i18n="hero.greeting">Portofolio Profesional</span>
+                <h1 class="hero-name">
+                    <span class="hero-name-first">Jery</span> <span class="hero-name-last hero-name-highlight">Andika</span>
+                </h1>
+
+                <p class="hero-title">
+                    <span class="hero-title-text" data-i18n="hero.title">Profil Profesional • Portofolio & CV</span>
+                </p>
+
+                <div class="hero-education" id="hero-education-row">
+                    <i data-lucide="graduation-cap"></i>
+                    <span id="hero-edu-text" data-i18n="hero.edu">Latar Belakang Pendidikan (Atur melalui Admin Panel)</span>
+                </div>
+
+                <p class="hero-description" data-i18n="hero.desc">
+                    Selamat datang di portofolio Jery Andika. Informasi profil, riwayat pendidikan, pengalaman kerja, proyek, sertifikat, dan kontak dapat dilengkapi melalui Panel Admin.
+                </p>
+
+                <div class="hero-cta">
+                    <a href="#cv-download" class="btn btn-primary cv-download-link">
+                        <i data-lucide="file-down"></i>
+                        <span data-i18n="hero.btn_cv">Unduh CV</span>
+                    </a>
+                    <a href="#portfolio" class="btn btn-outline">
+                        <i data-lucide="folder-kanban"></i>
+                        <span data-i18n="hero.btn_projects">Lihat Proyek</span>
+                    </a>
+                    <button class="btn-copy-email" title="Click to copy email address">
+                        <i data-lucide="copy"></i>
+                        <span data-i18n="hero.btn_copy_email">Salin Email</span>
+                    </button>
+                    <a id="hero-github-link" href="#contact" class="btn btn-outline" style="gap:8px;" title="Profil GitHub Jery Andika">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                        <span>GitHub</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Hero Portrait -->
+            <div class="hero-image">
+                <div class="hero-portrait-wrapper">
+                    <div class="hero-portrait-card">
+                        <img src="assets/img/hero-portrait.svg" alt="Jery Andika – Portfolio Portrait" class="hero-portrait-img">
+                    </div>
+                    <div class="hero-portrait-frame-glow"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Key Stats Counter Ribbon -->
+        <div class="container">
+            <div class="hero-stats-bar">
+                <div class="hero-stat-item">
+                    <span class="stat-number" id="stat-degree-num" data-i18n="stat.degree_num">—</span>
+                    <span class="stat-label" data-i18n="stat.degree_lbl">Pendidikan</span>
+                    <span class="stat-desc" id="stat-degree-desc" data-i18n="stat.degree_desc">Latar belakang akademik</span>
+                </div>
+                <div class="hero-stat-item">
+                    <span class="stat-number" id="stat-exp-num" data-i18n="stat.exp_num">—</span>
+                    <span class="stat-label" data-i18n="stat.exp_lbl">Pengalaman</span>
+                    <span class="stat-desc" id="stat-exp-desc" data-i18n="stat.exp_desc">Rekam jejak profesional</span>
+                </div>
+                <div class="hero-stat-item">
+                    <span class="stat-number" id="stat-proj-num" data-i18n="stat.research_num">0</span>
+                    <span class="stat-label" data-i18n="stat.research_lbl">Proyek & Karya</span>
+                    <span class="stat-desc" data-i18n="stat.research_desc">Portofolio & dokumentasi</span>
+                </div>
+                <div class="hero-stat-item">
+                    <span class="stat-number" id="stat-award-num" data-i18n="stat.awards_num">0</span>
+                    <span class="stat-label" data-i18n="stat.awards_lbl">Sertifikat & Prestasi</span>
+                    <span class="stat-desc" data-i18n="stat.awards_desc">Penghargaan & kredensial</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         HIGHLIGHT BAR
+    ============================================= -->
+    <div class="hero-trust-bar">
+        <div class="container trust-bar-container">
+            <div class="trust-item">
+                <i data-lucide="graduation-cap"></i>
+                <div class="trust-text">
+                    <span data-i18n="trust.edu">Pendidikan</span>
+                    <small id="trust-edu-sub" data-i18n="trust.edu_sub">Belum diatur</small>
+                </div>
+            </div>
+            <div class="trust-item">
+                <i data-lucide="briefcase"></i>
+                <div class="trust-text">
+                    <span data-i18n="trust.exp">Pengalaman Kerja</span>
+                    <small id="trust-exp-sub" data-i18n="trust.exp_sub">Belum diatur</small>
+                </div>
+            </div>
+            <div class="trust-item">
+                <i data-lucide="shield-check"></i>
+                <div class="trust-text">
+                    <span data-i18n="trust.cert">Sertifikasi</span>
+                    <small id="trust-cert-sub" data-i18n="trust.cert_sub">Tambahkan lewat Admin Panel</small>
+                </div>
+            </div>
+            <div class="trust-item">
+                <i data-lucide="users"></i>
+                <div class="trust-text">
+                    <span data-i18n="trust.org">Organisasi</span>
+                    <small id="trust-org-sub" data-i18n="trust.org_sub">Tambahkan lewat Admin Panel</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================
+         ABOUT ME SECTION
+    ============================================= -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i data-lucide="user-check"></i> <span data-i18n="about.tag">Profil Profesional</span></span>
+                <h2 class="section-title" data-i18n="about.title">About Me</h2>
+                <p class="section-subtitle" data-i18n="about.subtitle">Ringkasan profil pribadi, latar belakang, dan fokus keahlian profesional.</p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-image-card">
+                    <div class="about-portrait">
+                        <img src="assets/img/about-portrait.svg" alt="Jery Andika – Profile Overview" class="about-portrait-img">
+                        <div class="about-caption-badge">
+                            <h4 id="about-caption-name">Jery Andika</h4>
+                            <p id="about-caption-sub">Portfolio &amp; CV</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <p class="about-intro-lead" data-i18n="about.lead">
+                        Deskripsi profil Jery Andika masih menggunakan template default. Silakan lengkapi ringkasan profesional dan foto profil Anda melalui Admin Panel.
+                    </p>
+
+                    <p class="about-intro-text" data-i18n="about.text">
+                        Seluruh informasi pada bagian ini, termasuk bidang minat, pendidikan, dan biodata kontak, dapat diperbarui kapan saja melalui dashboard CMS.
+                    </p>
+
+                    <!-- 3 Core Value Pillars -->
+                    <div class="about-pillars">
+                        <div class="pillar-card">
+                            <div class="pillar-icon">
+                                <i data-lucide="shield-check"></i>
+                            </div>
+                            <h4 data-i18n="about.pillar1_title">Integritas &amp; Etika</h4>
+                            <p data-i18n="about.pillar1_desc">Menjunjung tinggi profesionalisme, tanggung jawab, dan kualitas kerja.</p>
+                        </div>
+                        <div class="pillar-card">
+                            <div class="pillar-icon">
+                                <i data-lucide="trending-up"></i>
+                            </div>
+                            <h4 data-i18n="about.pillar2_title">Analisis &amp; Solusi</h4>
+                            <p data-i18n="about.pillar2_desc">Berorientasi pada ketelitian data dan penyelesaian masalah secara efektif.</p>
+                        </div>
+                        <div class="pillar-card">
+                            <div class="pillar-icon">
+                                <i data-lucide="briefcase"></i>
+                            </div>
+                            <h4 data-i18n="about.pillar3_title">Eksekusi Profesional</h4>
+                            <p data-i18n="about.pillar3_desc">Adaptif dalam kerja tim maupun individu untuk mencapai target terbaik.</p>
+                        </div>
+                    </div>
+
+                    <!-- Details Grid -->
+                    <div class="about-details">
+                        <div class="about-detail-item">
+                            <i data-lucide="user"></i>
+                            <div>
+                                <span class="detail-label" data-i18n="about.lbl_name">Nama Lengkap</span>
+                                <span id="about-detail-name" class="detail-value">Jery Andika</span>
+                            </div>
+                        </div>
+                        <div class="about-detail-item">
+                            <i data-lucide="graduation-cap"></i>
+                            <div>
+                                <span class="detail-label" data-i18n="about.lbl_degree">Gelar &amp; Jurusan</span>
+                                <span id="about-detail-education" class="detail-value">-</span>
+                            </div>
+                        </div>
+                        <div class="about-detail-item">
+                            <i data-lucide="building-2"></i>
+                            <div>
+                                <span class="detail-label" data-i18n="about.lbl_inst">Institusi</span>
+                                <span id="about-detail-institution" class="detail-value">-</span>
+                            </div>
+                        </div>
+
+                        <!-- Location -->
+                        <div class="about-detail-item">
+                            <svg class="icon-brand icon-location" viewBox="0 0 24 24" width="22" height="22" aria-label="Location">
+                                <path fill="#EA4335" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                                <circle cx="12" cy="9" r="2.5" fill="#FFFFFF"/>
+                            </svg>
+                            <div>
+                                <span class="detail-label" data-i18n="about.lbl_loc">Lokasi / Domisili</span>
+                                <a id="about-detail-location" href="#contact" class="detail-value">-</a>
+                            </div>
+                        </div>
+
+                        <!-- Gmail / Email -->
+                        <div class="about-detail-item">
+                            <svg class="icon-brand icon-gmail" viewBox="0 0 24 24" width="22" height="22" aria-label="Gmail">
+                                <path fill="#4285F4" d="M22 6.5V19a2 2 0 0 1-2 2h-3V11.5l-5 3.5-5-3.5V21H4a2 2 0 0 1-2-2V6.5l10 7 10-7z"/>
+                                <path fill="#EA4335" d="M20 3H4a2 2 0 0 0-2 2v1.5l10 7 10-7V5a2 2 0 0 0-2-2z"/>
+                                <path fill="#FBBC05" d="M2 6.5L12 13.5 2 6.5z"/>
+                                <path fill="#34A853" d="M22 6.5L12 13.5 22 6.5z"/>
+                            </svg>
+                            <div>
+                                <span class="detail-label" data-i18n="about.lbl_email">Gmail / Email</span>
+                                <a id="about-detail-email" href="#contact" class="detail-value">Belum diatur</a>
+                            </div>
+                        </div>
+
+                        <div class="about-detail-item">
+                            <i data-lucide="check-circle-2"></i>
+                            <div>
+                                <span class="detail-label" data-i18n="about.lbl_status">Status Rekrutmen</span>
+                                <span class="detail-value" style="color:var(--success);" data-i18n="about.val_status">Siap Berkontribusi</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interest Badges -->
+                    <div class="about-interests">
+                        <h3 data-i18n="about.interests_title">Bidang Keahlian &amp; Minat Karir</h3>
+                        <div class="interest-tags">
+                            <span class="interest-tag">Tambahkan minat melalui Admin Panel</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         EDUCATION SECTION
+    ============================================= -->
+    <section id="education" class="section education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i data-lucide="book-open"></i> <span data-i18n="edu.tag">Riwayat Akademik</span></span>
+                <h2 class="section-title" data-i18n="edu.title">Education Background</h2>
+                <p class="section-subtitle" data-i18n="edu.subtitle">Riwayat pendidikan formal dan kompetensi akademik yang ditempuh.</p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="education-timeline">
+                <!-- Primary Education -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <i data-lucide="graduation-cap"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Institusi / Perguruan Tinggi</h3>
+                                <p class="timeline-subtitle" data-i18n="edu.pnl_degree">Program Studi / Bidang Keahlian</p>
+                            </div>
+                            <span class="timeline-badge">Jenjang Pendidikan</span>
+                        </div>
+
+                        <div class="timeline-meta">
+                            <span><i data-lucide="building"></i> <span data-i18n="edu.pnl_dept">-</span></span>
+                            <span><i data-lucide="map-pin"></i> <span id="edu-primary-loc" data-i18n="edu.pnl_loc">-</span></span>
+                            <span><i data-lucide="award"></i> <span id="edu-primary-period" data-i18n="edu.pnl_grad">-</span></span>
+                        </div>
+
+                        <div class="timeline-subjects">
+                            <h4 data-i18n="edu.courses_title">Mata Kuliah Relevan (Core Competencies)</h4>
+                            <div class="subject-tags">
+                                <span class="subject-tag">Tambahkan mata kuliah melalui Admin Panel</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Secondary School Foundation -->
+                <div class="timeline-item timeline-secondary">
+                    <div class="timeline-marker">
+                        <i data-lucide="school"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3 id="edu-sma-title" data-i18n="edu.sma_title">Pendidikan Menengah (SMA / SMK)</h3>
+                                <p id="edu-sma-sub" class="timeline-subtitle" data-i18n="edu.sma_sub">Jurusan / Peminatan</p>
+                            </div>
+                            <span id="edu-sma-period" class="timeline-badge" style="background:var(--bg-subtle); color:var(--text-muted); border-color:var(--border-subtle);">-</span>
+                        </div>
+                        <div class="timeline-meta">
+                            <span id="edu-sma-city"><i data-lucide="map-pin"></i> -</span>
+                            <span id="edu-sma-activities"><i data-lucide="trophy"></i> -</span>
+                        </div>
+                        <p id="edu-sma-desc" style="font-size:14px; color:var(--text-body); line-height:1.6;" data-i18n="edu.sma_desc">
+                            Detail pendidikan menengah belum diisi.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         PROFESSIONAL EXPERIENCE SECTION
+    ============================================= -->
+    <section id="experience" class="section experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i data-lucide="briefcase"></i> <span data-i18n="exp.tag">Pengalaman Kerja</span></span>
+                <h2 class="section-title" data-i18n="exp.title">Professional Experience</h2>
+                <p class="section-subtitle" data-i18n="exp.subtitle">Rekam jejak pengalaman kerja, magang, dan kontribusi profesional.</p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="experience-card">
+                <div class="experience-header">
+                    <div class="company-logo-badge">
+                        <i data-lucide="landmark"></i>
+                    </div>
+                    <div class="company-info">
+                        <h3 data-i18n="exp.company">Pengalaman Kerja / Magang</h3>
+                        <p class="company-branch"><span data-i18n="exp.branch">-</span></p>
+                    </div>
+                    <span class="experience-badge"><i data-lucide="shield-check" style="width:13px;height:13px;display:inline-block;vertical-align:middle;"></i> <span data-i18n="exp.badge">Experience</span></span>
+                </div>
+
+                <div class="experience-details">
+                    <div class="experience-meta">
+                        <span><i data-lucide="user-check"></i> <span data-i18n="exp.role_meta">Posisi: -</span></span>
+                        <span><i data-lucide="calendar"></i> <span data-i18n="exp.period_meta">Periode: -</span></span>
+                        <span><i data-lucide="map-pin"></i> <span id="exp-loc-meta" data-i18n="exp.loc_meta">Lokasi: -</span></span>
+                    </div>
+
+                    <!-- Responsibilities Grid -->
+                    <div class="duties-grid" id="exp-duties-grid">
+                        <div class="duty-item">
+                            <i data-lucide="clipboard-list"></i>
+                            <div>
+                                <strong style="color:var(--text-main); font-size:14px; display:block; margin-bottom:4px;" data-i18n="exp.empty_title">Belum Ada Tanggung Jawab Kerja</strong>
+                                <p data-i18n="exp.empty_desc">Tambahkan pengalaman dan deskripsi pekerjaan melalui Admin Panel.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activity Photos Gallery -->
+                    <div class="experience-gallery">
+                        <h4><i data-lucide="image"></i> <span data-i18n="exp.gallery_title">Dokumentasi Aktivitas</span></h4>
+                        <div class="gallery-grid" id="exp-gallery-grid">
+                            <div class="gallery-item" data-caption="Tambahkan foto dokumentasi aktivitas melalui Admin Panel">
+                                <img src="assets/img/activity-1.svg" alt="Activity Placeholder">
+                                <div class="gallery-item-overlay"><i data-lucide="maximize-2"></i></div>
+                            </div>
+                        </div>
+
+                        <!-- Toggle Button for Experience Activities -->
+                        <div class="expand-btn-wrapper" id="exp-expand-wrapper" style="display:none;">
+                            <button type="button" class="btn-expand-toggle" id="btn-toggle-exp-gallery">
+                                <span class="btn-expand-text" data-i18n="exp.btn_see_all">Lihat Semua Foto</span>
+                                <i data-lucide="chevron-down"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         PORTFOLIO & PROJECTS SECTION
+    ============================================= -->
+    <section id="portfolio" class="section portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i data-lucide="folder-git-2"></i> <span data-i18n="port.tag">Karya &amp; Proyek</span></span>
+                <h2 class="section-title" data-i18n="port.title">Portfolio &amp; Projects</h2>
+                <p class="section-subtitle" data-i18n="port.subtitle">Kumpulan proyek, riset, dan karya pilihan.</p>
+                <div class="section-line"></div>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all" data-i18n="port.filter_all">Semua Project</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="portfolio-card" data-category="default">
+                    <div class="card-image">
+                        <img src="assets/img/project-placeholder.svg" alt="Project Placeholder" class="card-img-cover">
+                        <span class="card-category">Default</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 data-i18n="port.empty_title">Belum Ada Proyek</h3>
+                        <p class="card-desc" data-i18n="port.empty_desc">Tambahkan proyek, portofolio, atau karya Anda melalui Panel Admin.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CERTIFICATES & TRAINING SECTION
+    ============================================= -->
+    <section id="certificates" class="section certificates">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i data-lucide="shield-check"></i> <span data-i18n="cert.tag">Sertifikasi &amp; Pelatihan</span></span>
+                <h2 class="section-title" data-i18n="cert.title">Certificates &amp; Credentials</h2>
+                <p class="section-subtitle" data-i18n="cert.subtitle">Sertifikat resmi yang membuktikan keahlian profesional dan pelatihan.</p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="certificates-grid">
+                <div class="certificate-card">
+                    <div class="cert-image">
+                        <img src="assets/img/cert-placeholder.svg" alt="Certificate Placeholder" class="cert-img-thumb" title="Click to view full preview">
+                        <div class="cert-seal"><i data-lucide="check"></i></div>
+                    </div>
+                    <div class="cert-body">
+                        <h3 data-i18n="cert.empty_title">Belum Ada Sertifikat</h3>
+                        <p class="cert-issuer"><i data-lucide="building"></i> <span data-i18n="cert.empty_desc">Tambahkan sertifikat melalui Admin Panel</span></p>
+                        <p class="cert-year"><i data-lucide="calendar"></i> -</p>
+                        <button class="btn btn-small btn-outline cert-view-btn"><i data-lucide="eye"></i> <span data-i18n="cert.btn_view">Lihat Sertifikat</span></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Toggle Button for Certificates -->
+            <div class="expand-btn-wrapper" id="cert-expand-wrapper" style="display:none;">
+                <button type="button" class="btn-expand-toggle" id="btn-toggle-certificates">
+                    <span class="btn-expand-text" data-i18n="cert.btn_see_all">Lihat Semua Sertifikat</span>
+                    <i data-lucide="chevron-down"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         ORGANIZATIONAL LEADERSHIP SECTION
+    ============================================= -->
+    <section id="organizations" class="section organizations">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i data-lucide="users"></i> <span data-i18n="org.tag">Pengalaman Organisasi</span></span>
+                <h2 class="section-title" data-i18n="org.title">Leadership &amp; Governance</h2>
+                <p class="section-subtitle" data-i18n="org.subtitle">Rekam jejak kepemimpinan, komunitas, dan pengalaman organisasi.</p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="org-timeline">
+                <div class="org-card">
+                    <div class="org-icon">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <div class="org-content">
+                        <div class="org-header">
+                            <h3 data-i18n="org.empty_title">Belum Ada Pengalaman Organisasi</h3>
+                            <span class="org-period">-</span>
+                        </div>
+                        <p class="org-position" data-i18n="org.empty_desc">Tambahkan riwayat organisasi dan kegiatan melalui Panel Admin.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         HONORS & ACHIEVEMENTS SECTION
+    ============================================= -->
+    <section id="achievements" class="section achievements">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i data-lucide="trophy"></i> <span data-i18n="ach.tag">Penghargaan &amp; Prestasi</span></span>
+                <h2 class="section-title" data-i18n="ach.title">Honors &amp; Achievements</h2>
+                <p class="section-subtitle" data-i18n="ach.subtitle">Prestasi dan penghargaan kompetitif yang pernah diraih.</p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i data-lucide="trophy"></i>
+                    </div>
+                    <h3 class="achievement-rank">—</h3>
+                    <p class="achievement-title" data-i18n="ach.empty_title">Belum Ada Prestasi</p>
+                    <p class="achievement-org" data-i18n="ach.empty_desc">Tambahkan melalui Admin Panel</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SKILLS & COMPETENCIES SECTION
+    ============================================= -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i data-lucide="check-circle-2"></i> <span data-i18n="skills.tag">Kompetensi Inti</span></span>
+                <h2 class="section-title" data-i18n="skills.title">Skills &amp; Core Competencies</h2>
+                <p class="section-subtitle" data-i18n="skills.subtitle">Penguasaan keahlian teknis dan kompetensi profesional.</p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Technical Skills -->
+                <div class="skills-category">
+                    <div class="skills-category-header">
+                        <i data-lucide="monitor-dot"></i>
+                        <h3 data-i18n="skills.tech_title">Technical Skills</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item"><i data-lucide="check"></i><span data-i18n="skills.empty">Tambahkan keahlian melalui Admin Panel</span></div>
+                    </div>
+                </div>
+
+                <!-- Professional Skills -->
+                <div class="skills-category">
+                    <div class="skills-category-header">
+                        <i data-lucide="sparkles"></i>
+                        <h3 data-i18n="skills.prof_title">Professional &amp; Soft Skills</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item"><i data-lucide="check"></i><span data-i18n="skills.empty">Tambahkan keahlian melalui Admin Panel</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         PHOTO GALLERY SECTION
+    ============================================= -->
+    <section id="gallery" class="section gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i data-lucide="camera"></i> <span data-i18n="gal.tag">Galeri Dokumentasi</span></span>
+                <h2 class="section-title" data-i18n="gal.title">Visual Journey</h2>
+                <p class="section-subtitle" data-i18n="gal.subtitle">Dokumentasi kegiatan, proyek, dan momen penting.</p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="gallery-masonry">
+                <div class="gallery-masonry-item" data-caption="Tambahkan foto dokumentasi galeri melalui Admin Panel">
+                    <img src="assets/img/gal-1.svg" alt="Gallery Placeholder">
+                    <div class="gallery-overlay"><span>Gallery Placeholder</span></div>
+                </div>
+            </div>
+
+            <!-- Toggle Button for Photo Gallery -->
+            <div class="expand-btn-wrapper" id="gallery-expand-wrapper" style="display:none;">
+                <button type="button" class="btn-expand-toggle" id="btn-toggle-gallery">
+                    <span class="btn-expand-text" data-i18n="gal.btn_see_all">Lihat Semua Galeri Foto</span>
+                    <i data-lucide="chevron-down"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CV DOWNLOAD SECTION (WITH A4 PREVIEW)
+    ============================================= -->
+    <section id="cv-download" class="section cv-download">
+        <div class="container">
+            <div class="cv-container">
+                <div class="cv-content">
+                    <div class="cv-icon">
+                        <i data-lucide="file-check"></i>
+                    </div>
+                    <h2 data-i18n="cv.title">Unduh Curriculum Vitae (CV)</h2>
+                    <p data-i18n="cv.desc">Dapatkan ringkasan kualifikasi akademik, pengalaman kerja, rekam jejak kepemimpinan, dan keahlian dalam format dokumen PDF resmi.</p>
+                    
+                    <div class="cv-actions">
+                        <a href="#cv-download" class="btn btn-primary btn-large cv-download-link">
+                            <i data-lucide="download"></i> <span data-i18n="cv.btn_download">Unduh CV (PDF Resmi)</span>
+                        </a>
+                        <a href="#cv-download" class="btn btn-outline btn-large cv-preview-link">
+                            <i data-lucide="eye"></i> <span data-i18n="cv.btn_preview">Buka Preview PDF</span>
+                        </a>
+                    </div>
+                    
+                    <p class="cv-note">
+                        <i data-lucide="check-circle-2"></i>
+                        <span data-i18n="cv.note">Format A4 • Siap Diunggah Melalui Panel Admin</span>
+                    </p>
+                </div>
+
+                <div class="cv-preview">
+                    <div class="cv-preview-frame">
+                        <div class="cv-sheet-preview">
+                            <div class="cv-sheet-header">
+                                <div class="cv-sheet-title">
+                                    <h3 id="cv-sheet-name">JERY ANDIKA</h3>
+                                    <p class="cv-sheet-tag" id="cv-sheet-tag">PORTFOLIO &amp; CURRICULUM VITAE</p>
+                                </div>
+                                <span class="cv-sheet-badge"><i data-lucide="shield-check" style="width:11px;height:11px;display:inline-block;vertical-align:middle;"></i> CV PREVIEW</span>
+                            </div>
+
+                            <div class="cv-sheet-body">
+                                <div class="cv-sheet-section">
+                                    <h4>PROFESSIONAL PROFILE</h4>
+                                    <p id="cv-sheet-profile">Ringkasan profil Jery Andika dapat diatur melalui Panel Admin.</p>
+                                </div>
+
+                                <div class="cv-sheet-section">
+                                    <h4>EDUCATION</h4>
+                                    <p><strong id="cv-sheet-edu-inst">Institusi / Perguruan Tinggi</strong></p>
+                                    <p class="cv-sheet-sub" id="cv-sheet-edu-sub">Program studi &amp; riwayat pendidikan</p>
+                                </div>
+
+                                <div class="cv-sheet-section">
+                                    <h4>EXPERIENCE</h4>
+                                    <p><strong id="cv-sheet-exp-comp">Pengalaman Kerja / Magang</strong></p>
+                                    <p class="cv-sheet-sub" id="cv-sheet-exp-sub">Jabatan &amp; deskripsi singkat pengalaman</p>
+                                </div>
+
+                                <div class="cv-sheet-section">
+                                    <h4>SKILLS &amp; HONORS</h4>
+                                    <p class="cv-sheet-sub" id="cv-sheet-skills-sub">Belum ada data ditambahkan</p>
+                                </div>
+                            </div>
+
+                            <div class="cv-sheet-footer">
+                                <a href="#cv-download" class="cv-sheet-btn cv-preview-link">
+                                    <i data-lucide="external-link"></i> <span data-i18n="cv.btn_preview">Buka Dokumen Lengkap (A4 PDF)</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CONTACT SECTION
+    ============================================= -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i data-lucide="mail"></i> <span data-i18n="contact.tag">Hubungi Saya</span></span>
+                <h2 class="section-title" data-i18n="contact.title">Get in Touch</h2>
+                <p class="section-subtitle" data-i18n="contact.subtitle">Terbuka untuk peluang karir, kolaborasi proyek, dan diskusi profesional.</p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p class="contact-intro" data-i18n="contact.intro">
+                        Silakan hubungi saya melalui kanal kontak di bawah ini atau kirimkan pesan langsung melalui formulir yang tersedia.
+                    </p>
+
+                    <div class="contact-details">
+                        <!-- Gmail / Email -->
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <svg class="icon-brand icon-gmail" viewBox="0 0 24 24" width="24" height="24" aria-label="Gmail">
+                                    <path fill="#4285F4" d="M22 6.5V19a2 2 0 0 1-2 2h-3V11.5l-5 3.5-5-3.5V21H4a2 2 0 0 1-2-2V6.5l10 7 10-7z"/>
+                                    <path fill="#EA4335" d="M20 3H4a2 2 0 0 0-2 2v1.5l10 7 10-7V5a2 2 0 0 0-2-2z"/>
+                                    <path fill="#FBBC05" d="M2 6.5L12 13.5 2 6.5z"/>
+                                    <path fill="#34A853" d="M22 6.5L12 13.5 22 6.5z"/>
+                                </svg>
+                            </div>
+                            <div style="flex:1;">
+                                <span class="contact-label" data-i18n="contact.email_label">Gmail / Email</span>
+                                <a id="contact-email-link" href="#contact" class="contact-email-text">Belum diatur</a>
+                            </div>
+                            <button class="contact-copy-btn" title="Salin Alamat Email">
+                                <i data-lucide="copy"></i>
+                            </button>
+                        </div>
+
+                        <!-- Location -->
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <svg class="icon-brand icon-location" viewBox="0 0 24 24" width="24" height="24" aria-label="Location">
+                                    <path fill="#EA4335" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                                    <circle cx="12" cy="9" r="2.5" fill="#FFFFFF"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="contact-label" data-i18n="contact.location_label">Lokasi / Domisili</span>
+                                <a id="contact-location-link" href="#contact" class="contact-val" style="color:var(--text-main);">-</a>
+                            </div>
+                        </div>
+
+                        <!-- LinkedIn -->
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.69 1.69 0 1 0 0-3.38 1.69 1.69 0 0 0 0 3.38m1.4 9.74v-8.37H5.06v8.37h2.8z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="contact-label">LinkedIn</span>
+                                <a id="contact-linkedin-link" href="#contact">Belum diatur</a>
+                            </div>
+                        </div>
+
+                        <!-- Instagram -->
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="contact-label">Instagram</span>
+                                <a id="contact-instagram-link" href="#contact">Belum diatur</a>
+                            </div>
+                        </div>
+
+                        <!-- WhatsApp -->
+                        <div class="contact-item">
+                            <div class="contact-item-icon" style="color: #25D366;">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="#25D366" aria-label="WhatsApp">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="contact-label" data-i18n="contact.wa_label">WhatsApp</span>
+                                <a id="contact-whatsapp-link" href="#contact" style="color: #25D366; font-weight: 600;">Belum diatur</a>
+                            </div>
+                        </div>
+
+                        <!-- GitHub -->
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-label="GitHub">
+                                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="contact-label">GitHub</span>
+                                <a id="contact-github-link" href="#contact">Belum diatur</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form Wrapper -->
+                <div class="contact-form-wrapper">
+                    <h3 data-i18n="contact.form_title">Kirim Pesan Langsung</h3>
+                    <p data-i18n="contact.form_sub">Isi formulir di bawah ini untuk mengirimkan pesan atau tawaran kerja sama.</p>
+
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name" data-i18n="contact.lbl_name">Nama Lengkap</label>
+                            <input type="text" id="name" name="name" required placeholder="Contoh: Budi Santoso" data-i18n-placeholder="contact.ph_name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" data-i18n="contact.lbl_email">Alamat Email</label>
+                            <input type="email" id="email" name="email" required placeholder="nama@instansi.com" data-i18n-placeholder="contact.ph_email">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject" data-i18n="contact.lbl_subject">Subjek / Topik</label>
+                            <input type="text" id="subject" name="subject" required placeholder="Contoh: Peluang Kolaborasi / Karir" data-i18n-placeholder="contact.ph_subject">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" data-i18n="contact.lbl_message">Pesan Anda</label>
+                            <textarea id="message" name="message" rows="4" required placeholder="Tuliskan pesan atau detail peluang yang ingin didiskusikan..." data-i18n-placeholder="contact.ph_message"></textarea>
+                        </div>
+
+                        <div class="form-actions" style="display:flex; gap:12px; flex-wrap:wrap; margin-top:8px;">
+                            <button type="submit" class="btn btn-primary btn-large" style="flex:1; min-width:200px;">
+                                <i data-lucide="send"></i>
+                                <span data-i18n="contact.btn_send">Kirim via Email</span>
+                            </button>
+                            <button type="button" id="btn-send-wa" class="btn btn-large" style="background:#25D366; color:#FFFFFF; border:none; display:flex; align-items:center; justify-content:center; gap:8px; font-weight:600; min-width:180px; box-shadow:0 4px 12px rgba(37,211,102,0.25);" title="Kirim pesan via WhatsApp">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                <span>Kirim via WhatsApp</span>
+                            </button>
+                        </div>
+
+                        <div id="form-status" class="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+    ============================================= -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <span id="footer-logo-badge" class="footer-logo">JA</span>
+                <p id="footer-name" class="footer-name">Jery Andika – Personal Portfolio &amp; CV</p>
+                <p class="footer-tagline" data-i18n="footer.tagline">Integritas • Profesionalisme • Portofolio Personal</p>
+            </div>
+
+            <div class="footer-links">
+                <a id="footer-email-link" href="#contact" title="Email">
+                    <svg class="icon-brand icon-gmail" viewBox="0 0 24 24" width="20" height="20" aria-label="Gmail">
+                        <path fill="#4285F4" d="M22 6.5V19a2 2 0 0 1-2 2h-3V11.5l-5 3.5-5-3.5V21H4a2 2 0 0 1-2-2V6.5l10 7 10-7z"/>
+                        <path fill="#EA4335" d="M20 3H4a2 2 0 0 0-2 2v1.5l10 7 10-7V5a2 2 0 0 0-2-2z"/>
+                        <path fill="#FBBC05" d="M2 6.5L12 13.5 2 6.5z"/>
+                        <path fill="#34A853" d="M22 6.5L12 13.5 22 6.5z"/>
+                    </svg>
+                </a>
+                <a id="footer-whatsapp-link" href="#contact" title="WhatsApp">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="#25D366" aria-label="WhatsApp">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                    </svg>
+                </a>
+                <a id="footer-linkedin-link" href="#contact" title="LinkedIn">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.69 1.69 0 1 0 0-3.38 1.69 1.69 0 0 0 0 3.38m1.4 9.74v-8.37H5.06v8.37h2.8z"/>
+                    </svg>
+                </a>
+                <a id="footer-instagram-link" href="#contact" title="Instagram">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+                    </svg>
+                </a>
+                <a id="footer-github-link" href="#contact" title="GitHub">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="footer-copyright">
+                <p>&copy; 2026 <span id="footer-copy-name">Jery Andika</span>. <span data-i18n="footer.rights">Hak Cipta Dilindungi Undang-Undang.</span> &bull; <a href="admin.html"><i data-lucide="lock" style="width:11px;height:11px;display:inline-block;vertical-align:middle;"></i> Admin Panel</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top" title="Kembali ke Atas">
+        <i data-lucide="chevron-up"></i>
+    </button>
+
+    <!-- Certificate Lightbox Modal -->
+    <div id="cert-lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" aria-label="Close modal"><i data-lucide="x"></i></button>
+            <img src="" alt="Certificate" class="lightbox-image">
+            <p class="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <!-- Project Details Modal -->
+    <div id="project-modal" class="lightbox">
+        <div class="project-modal-dialog">
+            <button class="lightbox-close" aria-label="Close modal"><i data-lucide="x"></i></button>
+            <div class="project-modal-header">
+                <span class="project-modal-tag">Kategori</span>
+                <h3 class="project-modal-title">Judul Proyek</h3>
+            </div>
+            <div class="project-modal-body">
+                <h4>Ringkasan Proyek</h4>
+                <p class="project-modal-summary"></p>
+                <h4>Detail &amp; Deskripsi</h4>
+                <ul class="project-modal-methodology"></ul>
+            </div>
+            <div class="project-modal-footer">
+                <a id="project-modal-pdf-btn" href="#cv-download" class="btn btn-small btn-primary cv-preview-link">
+                    <i data-lucide="download"></i> Unduh Dokumen (PDF)
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Toast Notification -->
+    <div id="toast-notification"></div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="assets/js/script.js"></script>
+
+</body>
+</html>

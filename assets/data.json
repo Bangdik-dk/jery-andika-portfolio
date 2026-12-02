@@ -1,0 +1,96 @@
+{
+  "branding": {
+    "logoUrl": "",
+    "logoText": "Jery Andika",
+    "logoSub": "Portfolio & CV",
+    "logoBadge": "JA"
+  },
+  "hero": {
+    "greeting": "Portofolio Profesional",
+    "greetingEn": "Professional Portfolio",
+    "name": "Jery Andika",
+    "title": "Profil Profesional • Portofolio & CV",
+    "titleEn": "Professional Profile • Portfolio & CV",
+    "education": "Latar Belakang Pendidikan (Atur melalui Admin Panel)",
+    "educationEn": "Educational Background (Configure via Admin Panel)",
+    "description": "Selamat datang di portofolio Jery Andika. Informasi profil, riwayat pendidikan, pengalaman kerja, proyek, sertifikat, dan kontak dapat dilengkapi melalui Panel Admin.",
+    "descriptionEn": "Welcome to Jery Andika's portfolio. Profile details, education, work experience, projects, certificates, and contact links can be configured via the Admin Panel.",
+    "portraitImage": "assets/img/hero-portrait.svg"
+  },
+  "about": {
+    "name": "Jery Andika",
+    "intro": "Deskripsi profil Jery Andika masih menggunakan template default. Silakan lengkapi ringkasan profesional dan foto profil Anda melalui Admin Panel.",
+    "introEn": "Jery Andika's profile description is currently set to the default template. Update your professional bio and portrait via the Admin Panel.",
+    "education": "-",
+    "educationEn": "-",
+    "institution": "-",
+    "location": "-",
+    "email": "",
+    "aboutImage": "assets/img/about-portrait.svg",
+    "interests": [],
+    "interestsEn": []
+  },
+  "education": {
+    "institution": "Institusi / Perguruan Tinggi",
+    "institutionEn": "Institution / University",
+    "degree": "Jenjang Pendidikan",
+    "degreeEn": "Degree",
+    "major": "Program Studi / Bidang Keahlian",
+    "majorEn": "Major / Field of Study",
+    "department": "-",
+    "departmentEn": "-",
+    "period": "-",
+    "previousEducation": "-",
+    "sma": {
+      "school": "Pendidikan Menengah (SMA / SMK)",
+      "schoolEn": "High School (SMA / SMK)",
+      "major": "Jurusan / Peminatan",
+      "majorEn": "Major / Concentration",
+      "period": "-",
+      "city": "-",
+      "cityEn": "-",
+      "activities": "-",
+      "activitiesEn": "-",
+      "description": "Detail pendidikan menengah belum diisi.",
+      "descriptionEn": "High school education details have not been added yet."
+    },
+    "subjects": [],
+    "subjectsEn": []
+  },
+  "experience": {
+    "badge": "Experience",
+    "badgeEn": "Experience",
+    "company": "Pengalaman Kerja / Magang",
+    "branch": "-",
+    "branchEn": "-",
+    "position": "-",
+    "positionEn": "-",
+    "period": "-",
+    "periodEn": "-",
+    "responsibilities": [],
+    "responsibilitiesEn": [],
+    "activities": []
+  },
+  "projects": [],
+  "certificates": [],
+  "organizations": [],
+  "achievements": [],
+  "skills": {
+    "technical": [],
+    "technicalEn": [],
+    "professional": [],
+    "professionalEn": []
+  },
+  "gallery": [],
+  "cv": {
+    "pdfPath": ""
+  },
+  "contact": {
+    "email": "",
+    "instagram": "",
+    "linkedin": "",
+    "location": "-",
+    "whatsapp": "",
+    "github": ""
+  }
+}

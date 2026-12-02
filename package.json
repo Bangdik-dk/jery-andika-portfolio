@@ -1,0 +1,18 @@
+{
+  "name": "jery-andika-portfolio",
+  "version": "1.0.0",
+  "description": "Jery Andika – Executive Portfolio & CV",
+  "main": "index.html",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "start": "node dev-server.js",
+    "serve": "node dev-server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "cv",
+    "jery-andika"
+  ],
+  "author": "Jery Andika",
+  "license": "ISC"
+}

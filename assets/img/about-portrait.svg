@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 620" width="100%" height="100%">
+  <defs>
+    <linearGradient id="abtBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F4F6FA" />
+    </linearGradient>
+    <linearGradient id="abtGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5C788" />
+      <stop offset="50%" stop-color="#C6A15B" />
+      <stop offset="100%" stop-color="#997534" />
+    </linearGradient>
+  </defs>
+  <rect width="500" height="620" rx="16" fill="url(#abtBg)" stroke="#E2E8F0" stroke-width="2" />
+  <path d="M 0 0 L 500 0 L 500 120 L 0 120 Z" fill="#102746" />
+  <circle cx="250" cy="120" r="70" fill="#0d203a" stroke="url(#abtGold)" stroke-width="3" />
+  <g transform="translate(250, 115)">
+    <circle cx="0" cy="-15" r="28" fill="#CBD5E1" />
+    <path d="M -40 45 C -35 15, -20 5, 0 5 C 20 5, 35 15, 40 45 Z" fill="#E2E8F0" />
+    <polygon points="0,15 -5,20 -3,40 0,45 3,40 5,20" fill="#C6A15B" />
+  </g>
+  <text x="250" y="225" font-family="'Inter', sans-serif" font-weight="700" font-size="22" fill="#102746" text-anchor="middle">JERY ANDIKA</text>
+  <text x="250" y="248" font-family="'Inter', sans-serif" font-weight="600" font-size="13" fill="#C6A15B" text-anchor="middle" letter-spacing="1">PROFESSIONAL PROFILE</text>
+  <text x="250" y="270" font-family="'Inter', sans-serif" font-weight="500" font-size="12" fill="#64748B" text-anchor="middle">Personal Portfolio Template • Default View</text>
+  <g transform="translate(45, 305)">
+    <rect x="0" y="0" width="125" height="85" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" />
+    <text x="62" y="34" font-family="'Inter', sans-serif" font-weight="700" font-size="20" fill="#102746" text-anchor="middle">—</text>
+    <text x="62" y="54" font-family="'Inter', sans-serif" font-weight="600" font-size="11" fill="#C6A15B" text-anchor="middle">EDUCATION</text>
+    <text x="62" y="70" font-family="'Inter', sans-serif" font-weight="400" font-size="9.5" fill="#64748B" text-anchor="middle">Editable in CMS</text>
+
+    <rect x="142" y="0" width="125" height="85" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" />
+    <text x="204" y="34" font-family="'Inter', sans-serif" font-weight="700" font-size="20" fill="#102746" text-anchor="middle">—</text>
+    <text x="204" y="54" font-family="'Inter', sans-serif" font-weight="600" font-size="11" fill="#C6A15B" text-anchor="middle">EXPERIENCE</text>
+    <text x="204" y="70" font-family="'Inter', sans-serif" font-weight="400" font-size="9.5" fill="#64748B" text-anchor="middle">Editable in CMS</text>
+
+    <rect x="284" y="0" width="125" height="85" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" />
+    <text x="346" y="34" font-family="'Inter', sans-serif" font-weight="700" font-size="20" fill="#102746" text-anchor="middle">—</text>
+    <text x="346" y="54" font-family="'Inter', sans-serif" font-weight="600" font-size="11" fill="#C6A15B" text-anchor="middle">PORTFOLIO</text>
+    <text x="346" y="70" font-family="'Inter', sans-serif" font-weight="400" font-size="9.5" fill="#64748B" text-anchor="middle">Editable in CMS</text>
+  </g>
+  <g transform="translate(45, 415)">
+    <rect x="0" y="0" width="410" height="170" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" />
+    <text x="24" y="32" font-family="'Inter', sans-serif" font-weight="700" font-size="13" fill="#102746" letter-spacing="0.5">DEFAULT TEMPLATE OVERVIEW</text>
+    <circle cx="34" cy="64" r="5" fill="#C6A15B" />
+    <text x="48" y="68" font-family="'Inter', sans-serif" font-weight="500" font-size="12" fill="#334155">Update biography &amp; photo via Admin Panel</text>
+    <circle cx="34" cy="96" r="5" fill="#C6A15B" />
+    <text x="48" y="100" font-family="'Inter', sans-serif" font-weight="500" font-size="12" fill="#334155">Add education, career experience &amp; projects</text>
+    <circle cx="34" cy="128" r="5" fill="#C6A15B" />
+    <text x="48" y="132" font-family="'Inter', sans-serif" font-weight="500" font-size="12" fill="#334155">Upload certificates, gallery photos &amp; PDF CV</text>
+    <circle cx="34" cy="156" r="5" fill="#C6A15B" />
+    <text x="48" y="159" font-family="'Inter', sans-serif" font-weight="500" font-size="11" fill="#64748B">Jery Andika • Clean Portfolio Template</text>
+  </g>
+</svg>
