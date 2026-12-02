@@ -1516,22 +1516,26 @@
             if (!currentData.contact) currentData.contact = {};
         }
 
+        const isLocalHost = (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
+
         // Fetch Initial Data
         async function loadSiteData() {
             let loaded = null;
 
-            // 1. Try Node.js dev server API first (authoritative from disk)
-            try {
-                const res = await fetch('/api/data');
-                if (res.ok) {
-                    loaded = await res.json();
-                }
-            } catch (e) {}
+            // 1. Try Node.js dev server API first when running locally
+            if (isLocalHost) {
+                try {
+                    const res = await fetch('/api/data');
+                    if (res.ok) {
+                        loaded = await res.json();
+                    }
+                } catch (e) {}
+            }
 
-            // 2. Try fetching static data.json
+            // 2. Try fetching static data.json with cache buster
             if (!loaded) {
                 try {
-                    const res = await fetch('assets/data.json');
+                    const res = await fetch('assets/data.json?t=' + Date.now());
                     if (res.ok) {
                         loaded = await res.json();
                     }
@@ -2338,6 +2342,11 @@
         }
 
         async function detectLocalDevServer() {
+            if (!isLocalHost) {
+                hasLocalDevServer = false;
+                updateGitHubStatusBadge();
+                return;
+            }
             try {
                 const res = await fetch('/api/git-status');
                 if (res.ok) {
