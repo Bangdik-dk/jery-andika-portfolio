@@ -14,7 +14,7 @@
     "institution": "Politeknik Negeri Lhokseumawe",
     "location": "Lhokseumawe, Aceh, Indonesia",
     "email": "dikadecoras10@gmail.com",
-    "aboutImage": "assets/img/about-portrait.svg",
+    "aboutImage": "assets/img/photo_1796395481046_57dcf86a-b4a1-4a6a-84b3-edb3601a0fc0.png",
     "interests": [
       "Web Dev",
       "Game Dev",
@@ -41,30 +41,33 @@
     "pdfPath": "assets/docs/Jery_Andika_CV_1796395339771.pdf"
   },
   "education": {
-    "institution": "Institusi / Perguruan Tinggi",
+    "institution": "Politeknik Negeri Lhokseumawe",
     "institutionEn": "Institution / University",
-    "degree": "Jenjang Pendidikan",
+    "degree": "D4 Degree",
     "degreeEn": "Degree",
-    "major": "Program Studi / Bidang Keahlian",
+    "major": "Teknologi Rekayasa Multimedia",
     "majorEn": "Major / Field of Study",
-    "department": "-",
+    "department": "Teknologi Informasi dan Komputer",
     "departmentEn": "-",
     "period": "-",
-    "previousEducation": "Pendidikan Menengah (SMA / SMK) — Jurusan / Peminatan",
+    "previousEducation": "MAS Darul Ulum — IPA",
     "sma": {
-      "school": "Pendidikan Menengah (SMA / SMK)",
+      "school": "MAS Darul Ulum",
       "schoolEn": "High School (SMA / SMK)",
-      "major": "Jurusan / Peminatan",
+      "major": "IPA",
       "majorEn": "Major / Concentration",
-      "period": "-",
-      "city": "-",
+      "period": "2019 – 2022",
+      "city": "Lhokseumawe",
       "cityEn": "-",
-      "activities": "-",
+      "activities": "",
       "activitiesEn": "-",
       "description": "Detail pendidikan menengah belum diisi.",
       "descriptionEn": "High school education details have not been added yet."
     },
-    "subjects": [],
+    "subjects": [
+      "Web Programming",
+      "Pemograman Game"
+    ],
     "subjectsEn": []
   },
   "experience": {
@@ -92,7 +95,7 @@
     ]
   },
   "hero": {
-    "greeting": "Portofolio Profesional",
+    "greeting": "My Portofolio ",
     "greetingEn": "Professional Portfolio",
     "name": "Jery Andika",
     "title": "Web Development, Game Dev.",
