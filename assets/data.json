@@ -151,6 +151,15 @@
       "subtitle": "Pengembangan dan Pengelolaan Website Berbasis WordPress",
       "description": "Berkontribusi dalam pengembangan dan pengelolaan website tentangbumil.com sebagai platform informasi dan layanan seputar ibu dan kehamilan. Proses pengembangan menggunakan WordPress dengan dukungan Elementor untuk membangun tampilan dan tata letak halaman website.",
       "pdfUrl": ""
+    },
+    {
+      "id": "project_1796400394969",
+      "title": "Penerapan Linear Congruential Generator (LCG) untuk Menentukan Perpindahan NPC pada Game 3D Survival Horror",
+      "category": "Final Project",
+      "image": "assets/img/item_1796401327493_Screenshot__711_.png",
+      "subtitle": "Pengembangan Game 3D Survival Horror dengan Sistem Perpindahan NPC Berbasis LCG",
+      "description": "Proyek ini merupakan pengembangan game 3D bergenre Survival Horror menggunakan Unity sebagai bagian dari penelitian tugas akhir. Game dirancang dengan konsep survival dan escape, di mana pemain harus berusaha bertahan hidup serta menghindari NPC yang berperan sebagai musuh.",
+      "pdfUrl": ""
     }
   ],
   "gallery": [],
