@@ -178,6 +178,15 @@
       "subtitle": "Desain Antarmuka dan Pengalaman Pengguna untuk Aplikasi Digital Wallet yang Modern dan Intuitif",
       "description": "Merancang desain UI/UX aplikasi dompet digital yang berfokus pada kemudahan penggunaan, kenyamanan, dan efisiensi transaksi. Proses perancangan mencakup pembuatan wireframe, desain antarmuka, serta prototipe interaktif menggunakan Figma dengan memperhatikan konsistensi visual dan pengalaman pengguna.",
       "pdfUrl": ""
+    },
+    {
+      "id": "project_1796408135208",
+      "title": "Web App Administrasi DO - CV. Hidup Makmur Aceh",
+      "category": "Web App",
+      "image": "assets/img/item_1796408526073_Screenshot_2026-12-05_012152.png",
+      "subtitle": "Digitalisasi Administrasi dan Pengelolaan Dokumen Pembuatan CPO",
+      "description": "Pengembangan aplikasi web untuk membantu proses administrasi pemuatan Crude Palm Oil (CPO) pada CV Hidup Makmur Aceh. Aplikasi ini dirancang untuk mempermudah pengelolaan data kendaraan, informasi pemuatan, serta pembuatan dokumen Delivery Order (DO) secara digital. Dilengkapi dengan dashboard administrasi, integrasi database, dan fitur ekspor dokumen untuk meningkatkan efisiensi serta meminimalkan pekerjaan manual.",
+      "pdfUrl": ""
     }
   ],
   "gallery": [],
