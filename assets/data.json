@@ -7,7 +7,7 @@
   },
   "about": {
     "name": "Jery Andika",
-    "intro": "Deskripsi profil Jery Andika masih menggunakan template default. Silakan lengkapi ringkasan profesional dan foto profil Anda melalui Admin Panel.",
+    "intro": "Berkomitmen terhadap integritas profesional, akuntabilitas kerja, ketelitian, dan pengembangan kompetensi di bidang teknologi informasi",
     "introEn": "Jery Andika's profile description is currently set to the default template. Update your professional bio and portrait via the Admin Panel.",
     "education": "D4 Teknologi Rekayasa Multimedia",
     "educationEn": "-",
@@ -61,7 +61,7 @@
       "cityEn": "-",
       "activities": "",
       "activitiesEn": "-",
-      "description": "Detail pendidikan menengah belum diisi.",
+      "description": "",
       "descriptionEn": "High school education details have not been added yet."
     },
     "subjects": [
@@ -110,11 +110,11 @@
   "projects": [
     {
       "id": "project_1796395232732",
-      "title": "Judul Proyek Baru",
-      "category": "Project",
-      "image": "assets/img/project-placeholder.svg",
-      "subtitle": "Sub-judul / Fokus proyek",
-      "description": "Deskripsi singkat mengenai tujuan, metode, dan hasil proyek.",
+      "title": "Web tentangbumil",
+      "category": "Intership",
+      "image": "assets/img/item_1796396302107_slider_2.png",
+      "subtitle": "Pengembangan dan Pengelolaan Website Berbasis WordPress",
+      "description": "Berkontribusi dalam pengembangan dan pengelolaan website tentangbumil.com sebagai platform informasi dan layanan seputar ibu dan kehamilan. Proses pengembangan menggunakan WordPress dengan dukungan Elementor untuk membangun tampilan dan tata letak halaman website.",
       "pdfUrl": ""
     }
   ],
