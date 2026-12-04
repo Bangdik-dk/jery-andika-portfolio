@@ -13,7 +13,7 @@
     "educationEn": "-",
     "institution": "Politeknik Negeri Lhokseumawe",
     "location": "Lhokseumawe, Aceh, Indonesia",
-    "email": "",
+    "email": "dikadecoras10@gmail.com",
     "aboutImage": "assets/img/about-portrait.svg",
     "interests": [
       "Web Dev",
@@ -30,15 +30,15 @@
   "achievements": [],
   "certificates": [],
   "contact": {
-    "email": "",
-    "instagram": "",
+    "email": "dikadecoras10@gmail.com",
+    "instagram": "@Bangdik_aja123",
     "linkedin": "",
-    "location": "-",
-    "whatsapp": "",
+    "location": "Lhokseumawe, Aceh, Indonesia",
+    "whatsapp": "082297940368",
     "github": ""
   },
   "cv": {
-    "pdfPath": ""
+    "pdfPath": "assets/docs/Jery_Andika_CV_1796395339771.pdf"
   },
   "education": {
     "institution": "Institusi / Perguruan Tinggi",
@@ -71,7 +71,7 @@
     "badge": "Experience",
     "badgeEn": "Experience",
     "company": "Sae Digital Akademi",
-    "branch": "-",
+    "branch": "Medan, Sumatera Utara 20135, ID",
     "branchEn": "-",
     "position": "Web Development",
     "positionEn": "-",
@@ -104,7 +104,17 @@
     "portraitImage": "assets/img/photo_1796394561122_Foto.png"
   },
   "organizations": [],
-  "projects": [],
+  "projects": [
+    {
+      "id": "project_1796395232732",
+      "title": "Judul Proyek Baru",
+      "category": "Project",
+      "image": "assets/img/project-placeholder.svg",
+      "subtitle": "Sub-judul / Fokus proyek",
+      "description": "Deskripsi singkat mengenai tujuan, metode, dan hasil proyek.",
+      "pdfUrl": ""
+    }
+  ],
   "gallery": [],
   "skills": {
     "technical": [],
