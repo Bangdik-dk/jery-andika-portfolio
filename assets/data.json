@@ -5,30 +5,40 @@
     "logoSub": "Portfolio & CV",
     "logoBadge": "JA"
   },
-  "hero": {
-    "greeting": "Portofolio Profesional",
-    "greetingEn": "Professional Portfolio",
-    "name": "Jery Andika",
-    "title": "Profil Profesional • Portofolio & CV",
-    "titleEn": "Professional Profile • Portfolio & CV",
-    "education": "Latar Belakang Pendidikan (Atur melalui Admin Panel)",
-    "educationEn": "Educational Background (Configure via Admin Panel)",
-    "description": "Selamat datang di portofolio Jery Andika. Informasi profil, riwayat pendidikan, pengalaman kerja, proyek, sertifikat, dan kontak dapat dilengkapi melalui Panel Admin.",
-    "descriptionEn": "Welcome to Jery Andika's portfolio. Profile details, education, work experience, projects, certificates, and contact links can be configured via the Admin Panel.",
-    "portraitImage": "assets/img/hero-portrait.svg"
-  },
   "about": {
     "name": "Jery Andika",
     "intro": "Deskripsi profil Jery Andika masih menggunakan template default. Silakan lengkapi ringkasan profesional dan foto profil Anda melalui Admin Panel.",
     "introEn": "Jery Andika's profile description is currently set to the default template. Update your professional bio and portrait via the Admin Panel.",
-    "education": "-",
+    "education": "D4 Teknologi Rekayasa Multimedia",
     "educationEn": "-",
-    "institution": "-",
-    "location": "-",
+    "institution": "Politeknik Negeri Lhokseumawe",
+    "location": "Lhokseumawe, Aceh, Indonesia",
     "email": "",
     "aboutImage": "assets/img/about-portrait.svg",
-    "interests": [],
+    "interests": [
+      "Web Dev",
+      "Game Dev",
+      "Unity",
+      "AR (Augmented Reality)",
+      "Figma",
+      "Ms. Office",
+      "Canva",
+      "Job Analist"
+    ],
     "interestsEn": []
+  },
+  "achievements": [],
+  "certificates": [],
+  "contact": {
+    "email": "",
+    "instagram": "",
+    "linkedin": "",
+    "location": "-",
+    "whatsapp": "",
+    "github": ""
+  },
+  "cv": {
+    "pdfPath": ""
   },
   "education": {
     "institution": "Institusi / Perguruan Tinggi",
@@ -40,7 +50,7 @@
     "department": "-",
     "departmentEn": "-",
     "period": "-",
-    "previousEducation": "-",
+    "previousEducation": "Pendidikan Menengah (SMA / SMK) — Jurusan / Peminatan",
     "sma": {
       "school": "Pendidikan Menengah (SMA / SMK)",
       "schoolEn": "High School (SMA / SMK)",
@@ -60,37 +70,44 @@
   "experience": {
     "badge": "Experience",
     "badgeEn": "Experience",
-    "company": "Pengalaman Kerja / Magang",
+    "company": "Sae Digital Akademi",
     "branch": "-",
     "branchEn": "-",
-    "position": "-",
+    "position": "Web Development",
     "positionEn": "-",
-    "period": "-",
+    "period": "2025",
     "periodEn": "-",
-    "responsibilities": [],
+    "responsibilities": [
+      "Bertanggung jawab dalam mendukung proses pengembangan website tentangbumil.com, sebuah platform yang berfokus pada penyediaan informasi dan edukasi kesehatan bagi ibu hamil. Berperan dalam perancangan antarmuka pengguna (UI/UX), pembuatan wireframe dan prototype menggunakan Figma, serta penyesuaian desain untuk meningkatkan kenyamanan, kemudahan navigasi, dan pengalaman pengguna. Selain itu, berkolaborasi dengan tim pengembang dalam proses penyempurnaan tampilan dan fitur website, serta melakukan evaluasi dan revisi desain berdasarkan kebutuhan pengguna dan masukan dari tim guna menghasilkan website yang informatif, responsif, dan mudah digunakan."
+    ],
     "responsibilitiesEn": [],
-    "activities": []
+    "activities": [
+      {
+        "title": "Aktivitas Baru",
+        "caption": "Keterangan dokumentasi aktivitas",
+        "image": "assets/img/item_1796394863093_Jery_Andika_melanjutkan_pembuatan_navigasi_konsultasi_03_Mei_2025.jpeg"
+      }
+    ]
   },
-  "projects": [],
-  "certificates": [],
+  "hero": {
+    "greeting": "Portofolio Profesional",
+    "greetingEn": "Professional Portfolio",
+    "name": "Jery Andika",
+    "title": "Web Development, Game Dev.",
+    "titleEn": "Professional Profile • Portfolio & CV",
+    "education": "Politeknik Negeri Lhokseumawe | Teknologi Rekayasa Multimedia",
+    "educationEn": "Educational Background (Configure via Admin Panel)",
+    "description": "Saya lulusan Diploma IV (D4) Teknologi Rekayasa Multimedia, Politeknik Negeri Lhokseumawe, dengan IPK 3,69. Memiliki minat dan kompetensi dalam bidang Web Development, khususnya pengembangan dan pengelolaan website yang responsif, fungsional, serta berorientasi pada kebutuhan pengguna. Memiliki pengalaman dalam membangun website menggunakan WordPress, Elementor, serta teknologi pengembangan web seperti HTML, CSS, dan JavaScript.",
+    "descriptionEn": "Welcome to Jery Andika's portfolio. Profile details, education, work experience, projects, certificates, and contact links can be configured via the Admin Panel.",
+    "portraitImage": "assets/img/photo_1796394561122_Foto.png"
+  },
   "organizations": [],
-  "achievements": [],
+  "projects": [],
+  "gallery": [],
   "skills": {
     "technical": [],
     "technicalEn": [],
     "professional": [],
     "professionalEn": []
-  },
-  "gallery": [],
-  "cv": {
-    "pdfPath": ""
-  },
-  "contact": {
-    "email": "",
-    "instagram": "",
-    "linkedin": "",
-    "location": "-",
-    "whatsapp": "",
-    "github": ""
   }
 }
