@@ -49,41 +49,43 @@
     "majorEn": "",
     "department": "Teknologi Informasi dan Komputer",
     "departmentEn": "",
-    "period": "-",
-    "previousEducation": "MAS Darul Ulum — IPA",
+    "period": "2022-2026",
+    "previousEducation": "MAS Darul Ulum — MIPA",
     "sma": {
       "school": "MAS Darul Ulum",
       "schoolEn": "",
-      "major": "IPA",
+      "major": "MIPA",
       "majorEn": "",
       "period": "2019 – 2022",
       "city": "Lhokseumawe",
       "cityEn": "",
       "activities": "",
       "activitiesEn": "",
-      "description": "",
+      "description": "Menempuh pendidikan jenjang Madrasah Aliyah di MAS Darul Ulum dengan memperoleh pengetahuan akademik serta mengembangkan kedisiplinan, tanggung jawab, dan kemampuan berpikir. Selama masa pendidikan, membangun dasar pembelajaran dan keterampilan yang menjadi bekal untuk melanjutkan pendidikan ke jenjang perguruan tinggi.",
       "descriptionEn": ""
     },
     "subjects": [
       "Web Programming",
       "Pemograman Game"
     ],
-    "subjectsEn": []
+    "subjectsEn": [],
+    "extra": [],
+    "location": "Jl. Banda Aceh–Medan Km. 280,3, Buketrata, Mesjid Punteut, Blang Mangat, Kota Lhokseumawe, Aceh 24301.",
+    "gpa": "3.69"
   },
   "experience": {
     "badge": "Experience",
     "badgeEn": "Experience",
-    "company": "Sae Digital Akademi",
-    "branch": "Medan, Sumatera Utara 20135, ID",
+    "company": "CV. Hidup Makmur Aceh",
+    "branch": "Lhokseumawe",
     "branchEn": "-",
-    "position": "Web Development",
+    "position": "Staff Administrasi",
     "positionEn": "-",
-    "period": "2025",
+    "period": "2022-2026",
     "periodEn": "-",
     "responsibilities": [
-      "Bertanggung jawab dalam mendukung proses pengembangan website tentangbumil.com, sebuah platform yang berfokus pada penyediaan informasi dan edukasi kesehatan bagi ibu hamil.",
-      "Tanggung jawa Berperan dalam perancangan antarmuka pengguna (UI/UX), pembuatan wireframe dan prototype menggunakan Figma, serta penyesuaian desain untuk meningkatkan kenyamanan, kemudahan navigasi, dan pengalaman pengguna. ",
-      "Tanggung jawab baruSelain itu, berkolaborasi dengan tim pengembang dalam proses penyempurnaan tampilan dan fitur website, serta melakukan evaluasi dan revisi desain berdasarkan kebutuhan pengguna dan masukan dari tim guna menghasilkan website yang informatif, responsif, dan mudah digunakan.b baru......"
+      "Bertanggung jawab melakukan penginputan dan pengelolaan data kendaraan pengangkut CPO (Crude Palm Oil) berdasarkan kontrak pengiriman. ",
+      "Melaksanakan pembuatan surat jalan untuk setiap kontrak, memastikan kesesuaian data kendaraan dan dokumen pengiriman, serta melakukan pemeriksaan data secara teliti agar proses administrasi operasional berjalan dengan baik, akurat, dan terorganisir."
     ],
     "responsibilitiesEn": [],
     "activities": [
@@ -91,8 +93,41 @@
         "title": "Aktivitas Baru",
         "caption": "Keterangan dokumentasi aktivitas",
         "image": "assets/img/item_1796394863093_Jery_Andika_melanjutkan_pembuatan_navigasi_konsultasi_03_Mei_2025.jpeg"
+      },
+      {
+        "title": "Aktivitas Baru",
+        "caption": "Keterangan dokumentasi aktivitas",
+        "image": "assets/img/item_1796400078178_Screenshot_2026-12-04_230104.png"
       }
-    ]
+    ],
+    "items": [
+      {
+        "company": "CV. Hidup Makmur Aceh",
+        "branch": "Lhokseumawe",
+        "badge": "Experience",
+        "position": "Staff Administrasi",
+        "period": "2022-2026",
+        "location": "Kota Lhokseumawe, Aceh",
+        "responsibilities": [
+          "Bertanggung jawab melakukan penginputan dan pengelolaan data kendaraan pengangkut CPO (Crude Palm Oil) berdasarkan kontrak pengiriman. ",
+          "Melaksanakan pembuatan surat jalan untuk setiap kontrak, memastikan kesesuaian data kendaraan dan dokumen pengiriman, serta melakukan pemeriksaan data secara teliti agar proses administrasi operasional berjalan dengan baik, akurat, dan terorganisir."
+        ]
+      },
+      {
+        "company": "Sae Digital Akademi",
+        "branch": "Medan, Sumatera Utara 20135, ID",
+        "badge": "Experience",
+        "position": "Web Development",
+        "period": "2025",
+        "location": "",
+        "responsibilities": [
+          "Bertanggung jawab dalam mendukung proses pengembangan website tentangbumil.com, sebuah platform yang berfokus pada penyediaan informasi dan edukasi kesehatan bagi ibu hamil.",
+          "Tanggung jawa Berperan dalam perancangan antarmuka pengguna (UI/UX), pembuatan wireframe dan prototype menggunakan Figma, serta penyesuaian desain untuk meningkatkan kenyamanan, kemudahan navigasi, dan pengalaman pengguna. ",
+          "Tanggung jawab baruSelain itu, berkolaborasi dengan tim pengembang dalam proses penyempurnaan tampilan dan fitur website, serta melakukan evaluasi dan revisi desain berdasarkan kebutuhan pengguna dan masukan dari tim guna menghasilkan website yang informatif, responsif, dan mudah digunakan."
+        ]
+      }
+    ],
+    "location": "Kota Lhokseumawe, Aceh"
   },
   "hero": {
     "greeting": "My Portofolio ",
