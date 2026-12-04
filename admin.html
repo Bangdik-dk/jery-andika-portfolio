@@ -1028,28 +1028,42 @@
                     <div class="panel-header">
                         <div class="panel-header-title">
                             <h3>Pendidikan Tinggi</h3>
-                            <p>Rincian kampus, jenjang, jurusan, dan mata kuliah relevan.</p>
+                            <p>Rincian kampus, jenjang, jurusan, alamat, periode, dan mata kuliah relevan.</p>
                         </div>
                     </div>
                     <div class="form-row">
                         <div class="form-group">
                             <label>Institusi / Kampus</label>
-                            <input type="text" id="edu_institution">
+                            <input type="text" id="edu_institution" placeholder="Contoh: Politeknik Negeri Lhokseumawe">
                         </div>
                         <div class="form-group">
                             <label>Jenjang Gelar (Badge)</label>
-                            <input type="text" id="edu_degree">
+                            <input type="text" id="edu_degree" placeholder="Contoh: D4 / S1">
                         </div>
                     </div>
                     <div class="form-row">
                         <div class="form-group">
                             <label>Program Studi</label>
-                            <input type="text" id="edu_major">
+                            <input type="text" id="edu_major" placeholder="Contoh: Teknologi Rekayasa Multimedia">
                         </div>
                         <div class="form-group">
                             <label>Jurusan / Fakultas</label>
-                            <input type="text" id="edu_department">
+                            <input type="text" id="edu_department" placeholder="Contoh: Teknologi Informasi dan Komputer">
                         </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Alamat / Lokasi Pendidikan</label>
+                            <input type="text" id="edu_location" placeholder="Contoh: Jl. Banda Aceh-Medan, Kota Lhokseumawe, Aceh">
+                        </div>
+                        <div class="form-group">
+                            <label>Tahun / Periode</label>
+                            <input type="text" id="edu_period" placeholder="Contoh: 2022 – 2026">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>IPK / Prestasi Akademik (Opsional)</label>
+                        <input type="text" id="edu_gpa" placeholder="Contoh: IPK 3.69 / 4.00">
                     </div>
                     <div class="form-group">
                         <label>Mata Kuliah Relevan (Coursework)</label>
@@ -1061,13 +1075,20 @@
                     </div>
                     <hr style="border:0; border-top:1px solid var(--border); margin:24px 0;">
                     <div class="panel-header-title" style="margin-bottom:16px;">
-                        <h3>Pendidikan Menengah Atas (SMA)</h3>
-                        <p>Rincian nama sekolah, peminatan / jurusan (IPA/IPS), dan tahun bersekolah.</p>
+                        <h3>Riwayat Pendidikan Tambahan (Opsional)</h3>
+                        <p>Tambahkan riwayat pendidikan lain (kursus intensif, kampus sebelumnya, atau sertifikasi akademik).</p>
+                    </div>
+                    <div id="edu_extra_list"></div>
+                    <button type="button" class="btn-add-item" onclick="addExtraEducation()" style="margin-bottom:8px;"><i data-lucide="plus"></i> Tambah Riwayat Pendidikan</button>
+                    <hr style="border:0; border-top:1px solid var(--border); margin:24px 0;">
+                    <div class="panel-header-title" style="margin-bottom:16px;">
+                        <h3>Pendidikan Menengah Atas (SMA / SMK / MA)</h3>
+                        <p>Rincian nama sekolah, peminatan / jurusan (IPA/IPS), alamat sekolah, dan tahun bersekolah.</p>
                     </div>
                     <div class="form-row">
                         <div class="form-group">
                             <label>Nama Sekolah / Jenjang</label>
-                            <input type="text" id="edu_sma_school" placeholder="Sekolah Menengah Atas (SMA / SMK)">
+                            <input type="text" id="edu_sma_school" placeholder="Sekolah Menengah Atas (SMA / SMK / MA)">
                         </div>
                         <div class="form-group">
                             <label>Jurusan / Peminatan</label>
@@ -1077,11 +1098,11 @@
                     <div class="form-row">
                         <div class="form-group">
                             <label>Tahun / Periode Bersekolah</label>
-                            <input type="text" id="edu_sma_period" placeholder="2020 – 2023">
+                            <input type="text" id="edu_sma_period" placeholder="2019 – 2022">
                         </div>
                         <div class="form-group">
-                            <label>Kota / Lokasi</label>
-                            <input type="text" id="edu_sma_city" placeholder="Kota, Provinsi">
+                            <label>Alamat / Kota Sekolah</label>
+                            <input type="text" id="edu_sma_city" placeholder="Contoh: Lhokseumawe, Aceh">
                         </div>
                     </div>
                     <div class="form-group">
@@ -1102,34 +1123,12 @@
                     <div class="panel-header">
                         <div class="panel-header-title">
                             <h3>Pengalaman Kerja &amp; Magang</h3>
-                            <p>Detail perusahaan/instansi, divisi, periode, tanggung jawab, dan foto aktivitas.</p>
+                            <p>Tambahkan dan kelola satu atau beberapa pengalaman kerja, instansi, jabatan, periode, lokasi, dan tanggung jawab.</p>
                         </div>
+                        <button type="button" class="btn-add-item" onclick="addExperienceItem()"><i data-lucide="plus"></i> Tambah Pengalaman Kerja</button>
                     </div>
-                    <div class="form-row">
-                        <div class="form-group">
-                            <label>Nama Perusahaan / Instansi</label>
-                            <input type="text" id="exp_company">
-                        </div>
-                        <div class="form-group">
-                            <label>Cabang / Divisi</label>
-                            <input type="text" id="exp_branch">
-                        </div>
-                    </div>
-                    <div class="form-row">
-                        <div class="form-group">
-                            <label>Posisi / Jabatan</label>
-                            <input type="text" id="exp_position">
-                        </div>
-                        <div class="form-group">
-                            <label>Periode</label>
-                            <input type="text" id="exp_period">
-                        </div>
-                    </div>
-                    <div class="form-group">
-                        <label>Daftar Tanggung Jawab &amp; Pekerjaan</label>
-                        <div id="exp_responsibilities_list"></div>
-                        <button type="button" class="btn-add-item" onclick="addResponsibility()"><i data-lucide="plus"></i> Tambah Tanggung Jawab</button>
-                    </div>
+
+                    <div id="experience_items_list"></div>
 
                     <div style="margin-top: 32px; border-top: 1px solid var(--border); padding-top: 20px;">
                         <h4 style="font-size:15px; margin-bottom:12px; color:var(--primary);">Galeri Foto Aktivitas Kerja</h4>
@@ -1243,12 +1242,13 @@
                     <div class="panel-header">
                         <div class="panel-header-title">
                             <h3>File CV Resmi (PDF)</h3>
-                            <p>Unggah dokumen PDF CV resmi yang dapat diunduh langsung dari website portofolio.</p>
+                            <p>Unggah dokumen PDF CV resmi atau tempel tautan file PDF CV ATS agar sinkron di halaman pratinjau &amp; tombol unduh.</p>
                         </div>
                     </div>
                     <div class="form-group">
-                        <label>File CV PDF Saat Ini</label>
-                        <input type="text" id="cv_pdfPath" readonly style="background:#ECEFF5;">
+                        <label>Path / Link File CV PDF Saat Ini</label>
+                        <input type="text" id="cv_pdfPath" placeholder="assets/docs/Jery_Andika_CV_1796395339771.pdf atau https://...">
+                        <p style="font-size:12px; color:var(--text-muted); margin-top:6px;">Unggah file PDF di bawah atau isi link PDF langsung (pratinjau pada halaman utama akan merender halaman PDF secara langsung bila path/URL bisa diakses).</p>
                     </div>
                     <div class="upload-field" style="margin-top:16px;">
                         <i data-lucide="file-text" style="width:40px; height:40px; color:var(--accent);"></i>
@@ -1257,7 +1257,7 @@
                                 <button class="btn-upload"><i data-lucide="upload"></i> Upload File CV PDF Baru</button>
                                 <input type="file" accept="application/pdf" onchange="handleCvUpload(this)">
                             </div>
-                            <p style="font-size:12px; color:var(--text-muted); margin-top:6px;">Upload file format .PDF resmi Anda. File akan otomatis tertaut ke tombol Download CV di website utama.</p>
+                            <p style="font-size:12px; color:var(--text-muted); margin-top:6px;">Upload file format .PDF resmi Anda. File akan otomatis tertaut ke pratinjau CV &amp; tombol Download CV di website utama.</p>
                         </div>
                     </div>
                 </div>
@@ -1501,9 +1501,28 @@
             if (!Array.isArray(currentData.about.interests)) currentData.about.interests = [];
             if (!currentData.education) currentData.education = {};
             if (!Array.isArray(currentData.education.subjects)) currentData.education.subjects = [];
+            if (!Array.isArray(currentData.education.extra)) currentData.education.extra = [];
             if (!currentData.experience) currentData.experience = {};
             if (!Array.isArray(currentData.experience.responsibilities)) currentData.experience.responsibilities = [];
             if (!Array.isArray(currentData.experience.activities)) currentData.experience.activities = [];
+            if (!Array.isArray(currentData.experience.items)) {
+                const hasLegacyExp = (currentData.experience.company && currentData.experience.company !== '-' && currentData.experience.company !== 'Pengalaman Kerja / Magang') ||
+                                     (currentData.experience.position && currentData.experience.position !== '-') ||
+                                     currentData.experience.responsibilities.length > 0;
+                if (hasLegacyExp) {
+                    currentData.experience.items = [{
+                        company: currentData.experience.company || '',
+                        branch: currentData.experience.branch || '',
+                        badge: currentData.experience.badge || 'Experience',
+                        position: currentData.experience.position || '',
+                        period: currentData.experience.period || '',
+                        location: currentData.experience.location || '',
+                        responsibilities: [...currentData.experience.responsibilities]
+                    }];
+                } else {
+                    currentData.experience.items = [];
+                }
+            }
             if (!Array.isArray(currentData.projects)) currentData.projects = [];
             if (!Array.isArray(currentData.certificates)) currentData.certificates = [];
             if (!Array.isArray(currentData.organizations)) currentData.organizations = [];
@@ -1619,6 +1638,9 @@
             document.getElementById('edu_degree').value = currentData.education.degree || '';
             document.getElementById('edu_major').value = currentData.education.major || '';
             document.getElementById('edu_department').value = currentData.education.department || '';
+            document.getElementById('edu_location').value = (currentData.education.location && currentData.education.location !== '-') ? currentData.education.location : '';
+            document.getElementById('edu_period').value = (currentData.education.period && currentData.education.period !== '-') ? currentData.education.period : '';
+            document.getElementById('edu_gpa').value = (currentData.education.gpa && currentData.education.gpa !== '-') ? currentData.education.gpa : '';
             document.getElementById('edu_previousEducation').value = currentData.education.previousEducation || '';
             const sma = currentData.education.sma || {};
             document.getElementById('edu_sma_school').value = sma.school || '';
@@ -1628,13 +1650,10 @@
             document.getElementById('edu_sma_activities').value = sma.activities || '';
             document.getElementById('edu_sma_desc').value = sma.description || '';
             renderTags('edu_subjects_container', currentData.education.subjects, removeSubject);
+            renderExtraEducations();
 
             // Experience
-            document.getElementById('exp_company').value = currentData.experience.company || '';
-            document.getElementById('exp_branch').value = currentData.experience.branch || '';
-            document.getElementById('exp_position').value = currentData.experience.position || '';
-            document.getElementById('exp_period').value = currentData.experience.period || '';
-            renderResponsibilities();
+            renderExperienceItems();
             renderExperienceActivities();
 
             // Projects
@@ -1722,29 +1741,186 @@
             renderTags(type === 'technical' ? 'skills_technical_container' : 'skills_professional_container', currentData.skills[type], (idx) => removeSkill(type, idx));
         }
 
-        // Responsibilities
-        function renderResponsibilities() {
-            const list = document.getElementById('exp_responsibilities_list');
+        // Extra Education Entries
+        function renderExtraEducations() {
+            const list = document.getElementById('edu_extra_list');
+            if (!list) return;
             list.innerHTML = '';
-            (currentData.experience.responsibilities || []).forEach((resp, idx) => {
+            const extras = currentData.education.extra || [];
+            extras.forEach((item, idx) => {
                 const div = document.createElement('div');
-                div.style.cssText = 'display:flex; gap:10px; margin-bottom:8px; align-items:center;';
+                div.className = 'repeat-item';
                 div.innerHTML = `
-                    <input type="text" value="${escapeHtml(resp)}" oninput="currentData.experience.responsibilities[${idx}] = this.value" style="flex:1; padding:8px 12px; border:1px solid var(--border); border-radius:6px;">
-                    <button type="button" class="btn-delete-item" onclick="removeResponsibility(${idx})"><i data-lucide="trash-2" style="width:14px;height:14px;"></i></button>
+                    <div class="repeat-item-header">
+                        <span>Pendidikan Tambahan #${idx + 1}: ${escapeHtml(item.institution || 'Institusi Baru')}</span>
+                        <button type="button" class="btn-delete-item" onclick="removeExtraEducation(${idx})"><i data-lucide="trash-2"></i> Hapus</button>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Institusi / Lembaga</label>
+                            <input type="text" value="${escapeHtml(item.institution || '')}" oninput="currentData.education.extra[${idx}].institution = this.value">
+                        </div>
+                        <div class="form-group">
+                            <label>Jenjang / Sertifikasi</label>
+                            <input type="text" value="${escapeHtml(item.degree || '')}" oninput="currentData.education.extra[${idx}].degree = this.value">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Jurusan / Program</label>
+                            <input type="text" value="${escapeHtml(item.major || '')}" oninput="currentData.education.extra[${idx}].major = this.value">
+                        </div>
+                        <div class="form-group">
+                            <label>Alamat / Lokasi</label>
+                            <input type="text" value="${escapeHtml(item.location || '')}" oninput="currentData.education.extra[${idx}].location = this.value">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Tahun / Periode</label>
+                            <input type="text" value="${escapeHtml(item.period || '')}" oninput="currentData.education.extra[${idx}].period = this.value">
+                        </div>
+                        <div class="form-group">
+                            <label>Fakultas / Keterangan Singkat</label>
+                            <input type="text" value="${escapeHtml(item.department || '')}" oninput="currentData.education.extra[${idx}].department = this.value">
+                        </div>
+                    </div>
+                    <div class="form-group" style="margin-bottom:0;">
+                        <label>Deskripsi</label>
+                        <textarea rows="2" oninput="currentData.education.extra[${idx}].description = this.value">${escapeHtml(item.description || '')}</textarea>
+                    </div>
                 `;
                 list.appendChild(div);
             });
             lucide.createIcons();
         }
-        function addResponsibility() {
-            if (!currentData.experience.responsibilities) currentData.experience.responsibilities = [];
-            currentData.experience.responsibilities.push('Tanggung jawab baru...');
-            renderResponsibilities();
+        function addExtraEducation() {
+            if (!Array.isArray(currentData.education.extra)) currentData.education.extra = [];
+            currentData.education.extra.push({
+                institution: 'Institusi Pendidikan Baru',
+                degree: '',
+                major: '',
+                department: '',
+                location: '',
+                period: '',
+                description: ''
+            });
+            renderExtraEducations();
         }
-        function removeResponsibility(idx) {
-            currentData.experience.responsibilities.splice(idx, 1);
-            renderResponsibilities();
+        function removeExtraEducation(idx) {
+            currentData.education.extra.splice(idx, 1);
+            renderExtraEducations();
+        }
+
+        // Multiple Work Experiences
+        function renderExperienceItems() {
+            const list = document.getElementById('experience_items_list');
+            if (!list) return;
+            list.innerHTML = '';
+            const items = currentData.experience.items || [];
+            if (items.length === 0) {
+                list.innerHTML = '<p style="font-size:13px; color:var(--text-muted); padding:14px; border:1px dashed var(--border); border-radius:8px; text-align:center;">Belum ada pengalaman kerja. Klik tombol <strong>+ Tambah Pengalaman Kerja</strong> di kanan atas untuk menambahkan.</p>';
+                lucide.createIcons();
+                return;
+            }
+            items.forEach((exp, idx) => {
+                if (!Array.isArray(exp.responsibilities)) exp.responsibilities = [];
+                const div = document.createElement('div');
+                div.className = 'repeat-item';
+                const respsHtml = exp.responsibilities.map((resp, rIdx) => `
+                    <div style="display:flex; gap:10px; margin-bottom:8px; align-items:center;">
+                        <input type="text" value="${escapeHtml(resp)}" oninput="currentData.experience.items[${idx}].responsibilities[${rIdx}] = this.value" style="flex:1; padding:8px 12px; border:1px solid var(--border); border-radius:6px;">
+                        <button type="button" class="btn-delete-item" onclick="removeExpResponsibility(${idx}, ${rIdx})"><i data-lucide="trash-2" style="width:14px;height:14px;"></i></button>
+                    </div>
+                `).join('');
+
+                div.innerHTML = `
+                    <div class="repeat-item-header">
+                        <span>Pengalaman Kerja #${idx + 1}: ${escapeHtml(exp.company || 'Perusahaan Baru')}</span>
+                        <div style="display:flex; gap:6px; align-items:center;">
+                            ${idx > 0 ? `<button type="button" class="btn-upload" style="padding:5px 9px; font-size:12px;" onclick="moveExperienceItem(${idx}, -1)" title="Geser ke atas"><i data-lucide="arrow-up" style="width:13px;height:13px;"></i></button>` : ''}
+                            ${idx < items.length - 1 ? `<button type="button" class="btn-upload" style="padding:5px 9px; font-size:12px;" onclick="moveExperienceItem(${idx}, 1)" title="Geser ke bawah"><i data-lucide="arrow-down" style="width:13px;height:13px;"></i></button>` : ''}
+                            <button type="button" class="btn-delete-item" onclick="removeExperienceItem(${idx})"><i data-lucide="trash-2"></i> Hapus</button>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Nama Perusahaan / Instansi</label>
+                            <input type="text" value="${escapeHtml(exp.company || '')}" oninput="currentData.experience.items[${idx}].company = this.value">
+                        </div>
+                        <div class="form-group">
+                            <label>Divisi / Bidang / Cabang</label>
+                            <input type="text" value="${escapeHtml(exp.branch || '')}" oninput="currentData.experience.items[${idx}].branch = this.value">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Posisi / Jabatan</label>
+                            <input type="text" value="${escapeHtml(exp.position || '')}" oninput="currentData.experience.items[${idx}].position = this.value">
+                        </div>
+                        <div class="form-group">
+                            <label>Periode</label>
+                            <input type="text" value="${escapeHtml(exp.period || '')}" placeholder="Contoh: Nov 2023 – Feb 2024" oninput="currentData.experience.items[${idx}].period = this.value">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Lokasi / Kota Perusahaan</label>
+                            <input type="text" value="${escapeHtml(exp.location || '')}" placeholder="Contoh: Kota Lhokseumawe, Aceh" oninput="currentData.experience.items[${idx}].location = this.value">
+                        </div>
+                        <div class="form-group">
+                            <label>Label Badge (Contoh: Full-time, Internship, Freelance)</label>
+                            <input type="text" value="${escapeHtml(exp.badge || 'Experience')}" oninput="currentData.experience.items[${idx}].badge = this.value">
+                        </div>
+                    </div>
+                    <div class="form-group" style="margin-bottom:0;">
+                        <label>Daftar Tanggung Jawab &amp; Pencapaian</label>
+                        <div>${respsHtml}</div>
+                        <button type="button" class="btn-add-item" onclick="addExpResponsibility(${idx})"><i data-lucide="plus"></i> Tambah Tanggung Jawab</button>
+                    </div>
+                `;
+                list.appendChild(div);
+            });
+            lucide.createIcons();
+        }
+        function addExperienceItem() {
+            if (!Array.isArray(currentData.experience.items)) currentData.experience.items = [];
+            currentData.experience.items.unshift({
+                company: 'Nama Perusahaan / Instansi Baru',
+                branch: '',
+                badge: 'Experience',
+                position: '',
+                period: '',
+                location: '',
+                responsibilities: ['Tanggung jawab utama...']
+            });
+            renderExperienceItems();
+        }
+        function removeExperienceItem(idx) {
+            currentData.experience.items.splice(idx, 1);
+            renderExperienceItems();
+        }
+        function moveExperienceItem(idx, dir) {
+            const arr = currentData.experience.items;
+            const target = idx + dir;
+            if (target < 0 || target >= arr.length) return;
+            const tmp = arr[idx];
+            arr[idx] = arr[target];
+            arr[target] = tmp;
+            renderExperienceItems();
+        }
+        function addExpResponsibility(expIdx) {
+            const item = currentData.experience.items[expIdx];
+            if (!item) return;
+            if (!Array.isArray(item.responsibilities)) item.responsibilities = [];
+            item.responsibilities.push('Tanggung jawab baru...');
+            renderExperienceItems();
+        }
+        function removeExpResponsibility(expIdx, respIdx) {
+            const item = currentData.experience.items[expIdx];
+            if (!item || !Array.isArray(item.responsibilities)) return;
+            item.responsibilities.splice(respIdx, 1);
+            renderExperienceItems();
         }
 
         // Experience Activities
@@ -2618,6 +2794,9 @@
             currentData.education.degree = document.getElementById('edu_degree').value;
             currentData.education.major = document.getElementById('edu_major').value;
             currentData.education.department = document.getElementById('edu_department').value;
+            currentData.education.location = document.getElementById('edu_location').value.trim();
+            currentData.education.period = document.getElementById('edu_period').value.trim();
+            currentData.education.gpa = document.getElementById('edu_gpa').value.trim();
             if (!currentData.education.sma) currentData.education.sma = {};
             currentData.education.sma.school = document.getElementById('edu_sma_school').value;
             currentData.education.sma.major = document.getElementById('edu_sma_major').value;
@@ -2628,10 +2807,25 @@
             currentData.education.previousEducation = document.getElementById('edu_sma_school').value + ' — ' + document.getElementById('edu_sma_major').value;
             document.getElementById('edu_previousEducation').value = currentData.education.previousEducation;
 
-            currentData.experience.company = document.getElementById('exp_company').value;
-            currentData.experience.branch = document.getElementById('exp_branch').value;
-            currentData.experience.position = document.getElementById('exp_position').value;
-            currentData.experience.period = document.getElementById('exp_period').value;
+            const expItems = Array.isArray(currentData.experience.items) ? currentData.experience.items : [];
+            if (expItems.length > 0) {
+                const firstExp = expItems[0];
+                currentData.experience.company = firstExp.company || '';
+                currentData.experience.branch = firstExp.branch || '';
+                currentData.experience.badge = firstExp.badge || 'Experience';
+                currentData.experience.position = firstExp.position || '';
+                currentData.experience.period = firstExp.period || '';
+                currentData.experience.location = firstExp.location || '';
+                currentData.experience.responsibilities = Array.isArray(firstExp.responsibilities) ? [...firstExp.responsibilities] : [];
+            } else {
+                currentData.experience.company = '-';
+                currentData.experience.branch = '-';
+                currentData.experience.badge = 'Experience';
+                currentData.experience.position = '-';
+                currentData.experience.period = '-';
+                currentData.experience.location = '-';
+                currentData.experience.responsibilities = [];
+            }
 
             currentData.contact.email = document.getElementById('contact_email').value;
             currentData.about.email = currentData.contact.email;
@@ -2641,7 +2835,7 @@
             currentData.contact.instagram = document.getElementById('contact_instagram').value;
             currentData.contact.github = document.getElementById('contact_github').value;
             if (!currentData.cv) currentData.cv = {};
-            currentData.cv.pdfPath = document.getElementById('cv_pdfPath').value;
+            currentData.cv.pdfPath = document.getElementById('cv_pdfPath').value.trim();
 
             // Save to LocalStorage for instant preview (ignore quota if large base64 images are pending upload)
             try {

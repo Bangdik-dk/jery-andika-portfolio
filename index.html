@@ -108,11 +108,11 @@
 
                 <div class="hero-education" id="hero-education-row">
                     <i data-lucide="graduation-cap"></i>
-                    <span id="hero-edu-text" data-i18n="hero.edu">Latar Belakang Pendidikan (Atur melalui Admin Panel)</span>
+                    <span id="hero-edu-text" data-i18n="hero.edu">Portofolio &amp; Riwayat Profesional</span>
                 </div>
 
                 <p class="hero-description" data-i18n="hero.desc">
-                    Selamat datang di portofolio Jery Andika. Informasi profil, riwayat pendidikan, pengalaman kerja, proyek, sertifikat, dan kontak dapat dilengkapi melalui Panel Admin.
+                    Portofolio resmi Jery Andika yang memuat profil profesional, riwayat pendidikan, pengalaman kerja, proyek, dan pencapaian.
                 </p>
 
                 <div class="hero-cta">
@@ -182,28 +182,28 @@
                 <i data-lucide="graduation-cap"></i>
                 <div class="trust-text">
                     <span data-i18n="trust.edu">Pendidikan</span>
-                    <small id="trust-edu-sub" data-i18n="trust.edu_sub">Belum diatur</small>
+                    <small id="trust-edu-sub" data-i18n="trust.edu_sub">Riwayat Akademik</small>
                 </div>
             </div>
             <div class="trust-item">
                 <i data-lucide="briefcase"></i>
                 <div class="trust-text">
                     <span data-i18n="trust.exp">Pengalaman Kerja</span>
-                    <small id="trust-exp-sub" data-i18n="trust.exp_sub">Belum diatur</small>
+                    <small id="trust-exp-sub" data-i18n="trust.exp_sub">Pengalaman Profesional</small>
                 </div>
             </div>
             <div class="trust-item">
                 <i data-lucide="shield-check"></i>
                 <div class="trust-text">
                     <span data-i18n="trust.cert">Sertifikasi</span>
-                    <small id="trust-cert-sub" data-i18n="trust.cert_sub">Tambahkan lewat Admin Panel</small>
+                    <small id="trust-cert-sub" data-i18n="trust.cert_sub">Kredensial &amp; Pelatihan</small>
                 </div>
             </div>
             <div class="trust-item">
                 <i data-lucide="users"></i>
                 <div class="trust-text">
                     <span data-i18n="trust.org">Organisasi</span>
-                    <small id="trust-org-sub" data-i18n="trust.org_sub">Tambahkan lewat Admin Panel</small>
+                    <small id="trust-org-sub" data-i18n="trust.org_sub">Kepemimpinan &amp; Komunitas</small>
                 </div>
             </div>
         </div>
@@ -234,12 +234,10 @@
 
                 <div class="about-content">
                     <p class="about-intro-lead" data-i18n="about.lead">
-                        Deskripsi profil Jery Andika masih menggunakan template default. Silakan lengkapi ringkasan profesional dan foto profil Anda melalui Admin Panel.
+                        Profil profesional Jery Andika.
                     </p>
 
-                    <p class="about-intro-text" data-i18n="about.text">
-                        Seluruh informasi pada bagian ini, termasuk bidang minat, pendidikan, dan biodata kontak, dapat diperbarui kapan saja melalui dashboard CMS.
-                    </p>
+                    <p class="about-intro-text" id="about-extra-text" style="display:none;"></p>
 
                     <!-- 3 Core Value Pillars -->
                     <div class="about-pillars">
@@ -326,11 +324,9 @@
                     </div>
 
                     <!-- Interest Badges -->
-                    <div class="about-interests">
+                    <div class="about-interests" id="about-interests-block">
                         <h3 data-i18n="about.interests_title">Bidang Keahlian &amp; Minat Karir</h3>
-                        <div class="interest-tags">
-                            <span class="interest-tag">Tambahkan minat melalui Admin Panel</span>
-                        </div>
+                        <div class="interest-tags"></div>
                     </div>
                 </div>
             </div>
@@ -349,7 +345,7 @@
                 <div class="section-line"></div>
             </div>
 
-            <div class="education-timeline">
+            <div class="education-timeline" id="education-timeline">
                 <!-- Primary Education -->
                 <div class="timeline-item">
                     <div class="timeline-marker">
@@ -365,16 +361,14 @@
                         </div>
 
                         <div class="timeline-meta">
-                            <span><i data-lucide="building"></i> <span data-i18n="edu.pnl_dept">-</span></span>
-                            <span><i data-lucide="map-pin"></i> <span id="edu-primary-loc" data-i18n="edu.pnl_loc">-</span></span>
-                            <span><i data-lucide="award"></i> <span id="edu-primary-period" data-i18n="edu.pnl_grad">-</span></span>
+                            <span id="edu-primary-dept-wrap"><i data-lucide="building"></i> <span data-i18n="edu.pnl_dept">-</span></span>
+                            <span id="edu-primary-loc-wrap"><i data-lucide="map-pin"></i> <span id="edu-primary-loc" data-i18n="edu.pnl_loc">-</span></span>
+                            <span id="edu-primary-period-wrap"><i data-lucide="calendar"></i> <span id="edu-primary-period" data-i18n="edu.pnl_grad">-</span></span>
                         </div>
 
-                        <div class="timeline-subjects">
+                        <div class="timeline-subjects" id="edu-subjects-block" style="display:none;">
                             <h4 data-i18n="edu.courses_title">Mata Kuliah Relevan (Core Competencies)</h4>
-                            <div class="subject-tags">
-                                <span class="subject-tag">Tambahkan mata kuliah melalui Admin Panel</span>
-                            </div>
+                            <div class="subject-tags"></div>
                         </div>
                     </div>
                 </div>
@@ -396,9 +390,7 @@
                             <span id="edu-sma-city"><i data-lucide="map-pin"></i> -</span>
                             <span id="edu-sma-activities"><i data-lucide="trophy"></i> -</span>
                         </div>
-                        <p id="edu-sma-desc" style="font-size:14px; color:var(--text-body); line-height:1.6;" data-i18n="edu.sma_desc">
-                            Detail pendidikan menengah belum diisi.
-                        </p>
+                        <p id="edu-sma-desc" style="font-size:14px; color:var(--text-body); line-height:1.6; display:none;"></p>
                     </div>
                 </div>
             </div>
@@ -417,53 +409,50 @@
                 <div class="section-line"></div>
             </div>
 
-            <div class="experience-card">
-                <div class="experience-header">
-                    <div class="company-logo-badge">
-                        <i data-lucide="landmark"></i>
+            <div id="experience-list" class="experience-list">
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="company-logo-badge">
+                            <i data-lucide="landmark"></i>
+                        </div>
+                        <div class="company-info">
+                            <h3 data-i18n="exp.company">Pengalaman Kerja / Magang</h3>
+                            <p class="company-branch"><span data-i18n="exp.branch">-</span></p>
+                        </div>
+                        <span class="experience-badge"><i data-lucide="shield-check" style="width:13px;height:13px;display:inline-block;vertical-align:middle;"></i> <span data-i18n="exp.badge">Experience</span></span>
                     </div>
-                    <div class="company-info">
-                        <h3 data-i18n="exp.company">Pengalaman Kerja / Magang</h3>
-                        <p class="company-branch"><span data-i18n="exp.branch">-</span></p>
+
+                    <div class="experience-details">
+                        <div class="experience-meta">
+                            <span><i data-lucide="user-check"></i> <span data-i18n="exp.role_meta">Posisi: -</span></span>
+                            <span><i data-lucide="calendar"></i> <span data-i18n="exp.period_meta">Periode: -</span></span>
+                            <span><i data-lucide="map-pin"></i> <span id="exp-loc-meta" data-i18n="exp.loc_meta">Lokasi: -</span></span>
+                        </div>
+
+                        <div class="duties-grid" id="exp-duties-grid">
+                            <div class="duty-item">
+                                <i data-lucide="clipboard-list"></i>
+                                <div>
+                                    <strong style="color:var(--text-main); font-size:14px; display:block; margin-bottom:4px;" data-i18n="exp.empty_title">Belum Ada Riwayat Pengalaman</strong>
+                                    <p data-i18n="exp.empty_desc">Daftar pengalaman kerja akan tampil di bagian ini.</p>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    <span class="experience-badge"><i data-lucide="shield-check" style="width:13px;height:13px;display:inline-block;vertical-align:middle;"></i> <span data-i18n="exp.badge">Experience</span></span>
                 </div>
+            </div>
 
-                <div class="experience-details">
-                    <div class="experience-meta">
-                        <span><i data-lucide="user-check"></i> <span data-i18n="exp.role_meta">Posisi: -</span></span>
-                        <span><i data-lucide="calendar"></i> <span data-i18n="exp.period_meta">Periode: -</span></span>
-                        <span><i data-lucide="map-pin"></i> <span id="exp-loc-meta" data-i18n="exp.loc_meta">Lokasi: -</span></span>
-                    </div>
+            <!-- Activity Photos Gallery -->
+            <div class="experience-gallery-card" id="experience-gallery-card" style="display:none;">
+                <div class="experience-gallery">
+                    <h4><i data-lucide="image"></i> <span data-i18n="exp.gallery_title">Dokumentasi Aktivitas</span></h4>
+                    <div class="gallery-grid" id="exp-gallery-grid"></div>
 
-                    <!-- Responsibilities Grid -->
-                    <div class="duties-grid" id="exp-duties-grid">
-                        <div class="duty-item">
-                            <i data-lucide="clipboard-list"></i>
-                            <div>
-                                <strong style="color:var(--text-main); font-size:14px; display:block; margin-bottom:4px;" data-i18n="exp.empty_title">Belum Ada Tanggung Jawab Kerja</strong>
-                                <p data-i18n="exp.empty_desc">Tambahkan pengalaman dan deskripsi pekerjaan melalui Admin Panel.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Activity Photos Gallery -->
-                    <div class="experience-gallery">
-                        <h4><i data-lucide="image"></i> <span data-i18n="exp.gallery_title">Dokumentasi Aktivitas</span></h4>
-                        <div class="gallery-grid" id="exp-gallery-grid">
-                            <div class="gallery-item" data-caption="Tambahkan foto dokumentasi aktivitas melalui Admin Panel">
-                                <img src="assets/img/activity-1.svg" alt="Activity Placeholder">
-                                <div class="gallery-item-overlay"><i data-lucide="maximize-2"></i></div>
-                            </div>
-                        </div>
-
-                        <!-- Toggle Button for Experience Activities -->
-                        <div class="expand-btn-wrapper" id="exp-expand-wrapper" style="display:none;">
-                            <button type="button" class="btn-expand-toggle" id="btn-toggle-exp-gallery">
-                                <span class="btn-expand-text" data-i18n="exp.btn_see_all">Lihat Semua Foto</span>
-                                <i data-lucide="chevron-down"></i>
-                            </button>
-                        </div>
+                    <div class="expand-btn-wrapper" id="exp-expand-wrapper" style="display:none;">
+                        <button type="button" class="btn-expand-toggle" id="btn-toggle-exp-gallery">
+                            <span class="btn-expand-text" data-i18n="exp.btn_see_all">Lihat Semua Foto</span>
+                            <i data-lucide="chevron-down"></i>
+                        </button>
                     </div>
                 </div>
             </div>
@@ -495,7 +484,7 @@
                     </div>
                     <div class="card-body">
                         <h3 data-i18n="port.empty_title">Belum Ada Proyek</h3>
-                        <p class="card-desc" data-i18n="port.empty_desc">Tambahkan proyek, portofolio, atau karya Anda melalui Panel Admin.</p>
+                        <p class="card-desc" data-i18n="port.empty_desc">Daftar proyek dan karya pilihan akan ditampilkan di sini.</p>
                     </div>
                 </div>
             </div>
@@ -522,7 +511,7 @@
                     </div>
                     <div class="cert-body">
                         <h3 data-i18n="cert.empty_title">Belum Ada Sertifikat</h3>
-                        <p class="cert-issuer"><i data-lucide="building"></i> <span data-i18n="cert.empty_desc">Tambahkan sertifikat melalui Admin Panel</span></p>
+                        <p class="cert-issuer"><i data-lucide="building"></i> <span data-i18n="cert.empty_desc">Kredensial &amp; sertifikat akan ditampilkan di sini</span></p>
                         <p class="cert-year"><i data-lucide="calendar"></i> -</p>
                         <button class="btn btn-small btn-outline cert-view-btn"><i data-lucide="eye"></i> <span data-i18n="cert.btn_view">Lihat Sertifikat</span></button>
                     </div>
@@ -561,7 +550,7 @@
                             <h3 data-i18n="org.empty_title">Belum Ada Pengalaman Organisasi</h3>
                             <span class="org-period">-</span>
                         </div>
-                        <p class="org-position" data-i18n="org.empty_desc">Tambahkan riwayat organisasi dan kegiatan melalui Panel Admin.</p>
+                        <p class="org-position" data-i18n="org.empty_desc">Riwayat organisasi dan kepemimpinan akan ditampilkan di sini.</p>
                     </div>
                 </div>
             </div>
@@ -587,7 +576,7 @@
                     </div>
                     <h3 class="achievement-rank">—</h3>
                     <p class="achievement-title" data-i18n="ach.empty_title">Belum Ada Prestasi</p>
-                    <p class="achievement-org" data-i18n="ach.empty_desc">Tambahkan melalui Admin Panel</p>
+                    <p class="achievement-org" data-i18n="ach.empty_desc">Penghargaan dan pencapaian akan ditampilkan di sini</p>
                 </div>
             </div>
         </div>
@@ -613,7 +602,7 @@
                         <h3 data-i18n="skills.tech_title">Technical Skills</h3>
                     </div>
                     <div class="skills-list">
-                        <div class="skill-item"><i data-lucide="check"></i><span data-i18n="skills.empty">Tambahkan keahlian melalui Admin Panel</span></div>
+                        <div class="skill-item"><i data-lucide="check"></i><span data-i18n="skills.empty">Belum ada data keahlian</span></div>
                     </div>
                 </div>
 
@@ -624,7 +613,7 @@
                         <h3 data-i18n="skills.prof_title">Professional &amp; Soft Skills</h3>
                     </div>
                     <div class="skills-list">
-                        <div class="skill-item"><i data-lucide="check"></i><span data-i18n="skills.empty">Tambahkan keahlian melalui Admin Panel</span></div>
+                        <div class="skill-item"><i data-lucide="check"></i><span data-i18n="skills.empty">Belum ada data keahlian</span></div>
                     </div>
                 </div>
             </div>
@@ -644,9 +633,9 @@
             </div>
 
             <div class="gallery-masonry">
-                <div class="gallery-masonry-item" data-caption="Tambahkan foto dokumentasi galeri melalui Admin Panel">
+                <div class="gallery-masonry-item" data-caption="Dokumentasi Portofolio Jery Andika">
                     <img src="assets/img/gal-1.svg" alt="Gallery Placeholder">
-                    <div class="gallery-overlay"><span>Gallery Placeholder</span></div>
+                    <div class="gallery-overlay"><span>Visual Journey</span></div>
                 </div>
             </div>
 
@@ -684,25 +673,51 @@
                     
                     <p class="cv-note">
                         <i data-lucide="check-circle-2"></i>
-                        <span data-i18n="cv.note">Format A4 • Siap Diunggah Melalui Panel Admin</span>
+                        <span data-i18n="cv.note">Format A4 Terverifikasi • ATS-Friendly • Siap Ditinjau Tim HRD &amp; Rekruter</span>
                     </p>
                 </div>
 
                 <div class="cv-preview">
                     <div class="cv-preview-frame">
-                        <div class="cv-sheet-preview">
+                        <!-- Live Rendered PDF Preview (Synced with Uploaded ATS PDF) -->
+                        <div id="cv-pdf-viewer" class="cv-pdf-viewer" style="display:none;">
+                            <div class="cv-pdf-canvas-wrap">
+                                <canvas id="cv-pdf-canvas"></canvas>
+                                <div id="cv-pdf-loading" class="cv-pdf-loading">
+                                    <span>Memuat preview CV PDF...</span>
+                                </div>
+                            </div>
+                            <div class="cv-pdf-toolbar">
+                                <div class="cv-pdf-nav">
+                                    <button type="button" id="cv-pdf-prev" class="cv-pdf-nav-btn" aria-label="Halaman sebelumnya" title="Halaman sebelumnya">
+                                        <i data-lucide="chevron-left" style="width:15px;height:15px;"></i>
+                                    </button>
+                                    <span id="cv-pdf-page-info" class="cv-pdf-page-info">1 / 1</span>
+                                    <button type="button" id="cv-pdf-next" class="cv-pdf-nav-btn" aria-label="Halaman berikutnya" title="Halaman berikutnya">
+                                        <i data-lucide="chevron-right" style="width:15px;height:15px;"></i>
+                                    </button>
+                                </div>
+                                <a href="#cv-download" class="cv-sheet-btn cv-preview-link" style="padding:6px 14px; font-size:11.5px;">
+                                    <i data-lucide="external-link" style="width:13px;height:13px;"></i>
+                                    <span data-i18n="cv.btn_preview">Buka Preview PDF</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Fallback Summary Preview Sheet -->
+                        <div class="cv-sheet-preview" id="cv-sheet-preview">
                             <div class="cv-sheet-header">
                                 <div class="cv-sheet-title">
                                     <h3 id="cv-sheet-name">JERY ANDIKA</h3>
                                     <p class="cv-sheet-tag" id="cv-sheet-tag">PORTFOLIO &amp; CURRICULUM VITAE</p>
                                 </div>
-                                <span class="cv-sheet-badge"><i data-lucide="shield-check" style="width:11px;height:11px;display:inline-block;vertical-align:middle;"></i> CV PREVIEW</span>
+                                <span class="cv-sheet-badge"><i data-lucide="shield-check" style="width:11px;height:11px;display:inline-block;vertical-align:middle;"></i> ATS-VERIFIED</span>
                             </div>
 
                             <div class="cv-sheet-body">
                                 <div class="cv-sheet-section">
                                     <h4>PROFESSIONAL PROFILE</h4>
-                                    <p id="cv-sheet-profile">Ringkasan profil Jery Andika dapat diatur melalui Panel Admin.</p>
+                                    <p id="cv-sheet-profile">Ringkasan profil profesional Jery Andika.</p>
                                 </div>
 
                                 <div class="cv-sheet-section">
@@ -713,13 +728,15 @@
 
                                 <div class="cv-sheet-section">
                                     <h4>EXPERIENCE</h4>
-                                    <p><strong id="cv-sheet-exp-comp">Pengalaman Kerja / Magang</strong></p>
-                                    <p class="cv-sheet-sub" id="cv-sheet-exp-sub">Jabatan &amp; deskripsi singkat pengalaman</p>
+                                    <div id="cv-sheet-exp-list">
+                                        <p><strong id="cv-sheet-exp-comp">-</strong></p>
+                                        <p class="cv-sheet-sub" id="cv-sheet-exp-sub">-</p>
+                                    </div>
                                 </div>
 
-                                <div class="cv-sheet-section">
-                                    <h4>SKILLS &amp; HONORS</h4>
-                                    <p class="cv-sheet-sub" id="cv-sheet-skills-sub">Belum ada data ditambahkan</p>
+                                <div class="cv-sheet-section" id="cv-sheet-skills-section">
+                                    <h4>SKILLS &amp; INTERESTS</h4>
+                                    <p class="cv-sheet-sub" id="cv-sheet-skills-sub">-</p>
                                 </div>
                             </div>
 
@@ -974,6 +991,7 @@
 
     <!-- Scripts -->
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
     <script src="assets/js/script.js"></script>
 
 </body>

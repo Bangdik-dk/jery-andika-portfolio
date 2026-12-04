@@ -3160,3 +3160,125 @@ button {
   display: none !important;
 }
 
+/* ============================================================
+   MULTI-EXPERIENCE STACK & LIVE ATS PDF VIEWER
+   ============================================================ */
+.experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.experience-list .experience-card {
+  width: 100%;
+}
+
+.experience-gallery-card {
+  max-width: 960px;
+  margin: 28px auto 0;
+  background-color: var(--bg-card);
+  border-radius: var(--radius-xl);
+  padding: 32px 40px;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border-card);
+}
+
+.experience-gallery-card .experience-gallery {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+
+@media (max-width: 768px) {
+  .experience-gallery-card {
+    padding: 24px 20px;
+  }
+}
+
+.cv-pdf-viewer {
+  display: flex;
+  flex-direction: column;
+  background: #F8FAFC;
+}
+
+.cv-pdf-canvas-wrap {
+  position: relative;
+  background: #FFFFFF;
+  min-height: 460px;
+  max-height: 560px;
+  overflow-y: auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+#cv-pdf-canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.cv-pdf-loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #FFFFFF;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cv-pdf-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  background: #F1F5F9;
+  border-top: 1px solid #E2E8F0;
+}
+
+.cv-pdf-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cv-pdf-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  border: 1px solid #CBD5E1;
+  background: #FFFFFF;
+  color: #0B192C;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.cv-pdf-nav-btn:hover:not(:disabled) {
+  background: #0B192C;
+  color: #FFFFFF;
+  border-color: #0B192C;
+}
+
+.cv-pdf-nav-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.cv-pdf-page-info {
+  font-size: 12px;
+  font-weight: 700;
+  color: #334155;
+  min-width: 52px;
+  text-align: center;
+}
+
+

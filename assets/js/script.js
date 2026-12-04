@@ -22,8 +22,8 @@ const I18N = {
     "hero.status": "Tersedia untuk Peluang Profesional",
     "hero.greeting": "Portofolio Profesional",
     "hero.title": "Profil Profesional • Portofolio & CV",
-    "hero.edu": "Latar Belakang Pendidikan (Atur melalui Admin Panel)",
-    "hero.desc": "Selamat datang di portofolio Jery Andika. Informasi profil, riwayat pendidikan, pengalaman kerja, proyek, sertifikat, dan kontak dapat dilengkapi melalui Panel Admin.",
+    "hero.edu": "Portofolio & Riwayat Profesional",
+    "hero.desc": "Portofolio resmi Jery Andika yang memuat profil profesional, riwayat pendidikan, pengalaman kerja, proyek, dan pencapaian.",
     "hero.btn_cv": "Unduh CV",
     "hero.btn_projects": "Lihat Proyek",
     "hero.btn_copy_email": "Salin Email",
@@ -44,20 +44,20 @@ const I18N = {
 
     // Trust Bar
     "trust.edu": "Pendidikan",
-    "trust.edu_sub": "Belum diatur",
+    "trust.edu_sub": "Riwayat Akademik",
     "trust.exp": "Pengalaman Kerja",
-    "trust.exp_sub": "Belum diatur",
+    "trust.exp_sub": "Pengalaman Profesional",
     "trust.cert": "Sertifikasi",
-    "trust.cert_sub": "Tambahkan lewat Admin Panel",
+    "trust.cert_sub": "Kredensial & Pelatihan",
     "trust.org": "Organisasi",
-    "trust.org_sub": "Tambahkan lewat Admin Panel",
+    "trust.org_sub": "Kepemimpinan & Komunitas",
 
     // About Section
     "about.tag": "Profil Profesional",
     "about.title": "About Me",
     "about.subtitle": "Ringkasan profil pribadi, latar belakang, dan fokus keahlian profesional.",
-    "about.lead": "Deskripsi profil Jery Andika masih menggunakan template default. Silakan lengkapi ringkasan profesional dan foto profil Anda melalui Admin Panel.",
-    "about.text": "Seluruh informasi pada bagian ini, termasuk bidang minat, pendidikan, dan biodata kontak, dapat diperbarui kapan saja melalui dashboard CMS.",
+    "about.lead": "Profil profesional Jery Andika.",
+    "about.text": "",
     "about.pillar1_title": "Integritas & Etika",
     "about.pillar1_desc": "Menjunjung tinggi profesionalisme, tanggung jawab, dan kualitas kerja.",
     "about.pillar2_title": "Analisis & Solusi",
@@ -84,7 +84,7 @@ const I18N = {
     "edu.courses_title": "Mata Kuliah Relevan (Core Competencies)",
     "edu.sma_title": "Pendidikan Menengah (SMA / SMK)",
     "edu.sma_sub": "Jurusan / Peminatan",
-    "edu.sma_desc": "Detail pendidikan menengah belum diisi.",
+    "edu.sma_desc": "",
 
     // Professional Experience
     "exp.tag": "Pengalaman Kerja",
@@ -96,8 +96,8 @@ const I18N = {
     "exp.role_meta": "Posisi: -",
     "exp.period_meta": "Periode: -",
     "exp.loc_meta": "Lokasi: -",
-    "exp.empty_title": "Belum Ada Tanggung Jawab Kerja",
-    "exp.empty_desc": "Tambahkan pengalaman dan deskripsi pekerjaan melalui Admin Panel.",
+    "exp.empty_title": "Belum Ada Riwayat Pengalaman",
+    "exp.empty_desc": "Daftar pengalaman kerja akan tampil di bagian ini.",
     "exp.gallery_title": "Dokumentasi Aktivitas",
     "exp.btn_see_all": "Lihat Semua Foto",
     "exp.btn_less": "Tampilkan Lebih Sedikit",
@@ -110,7 +110,7 @@ const I18N = {
     "port.btn_details": "Detail Proyek",
     "port.btn_pdf": "Dokumen PDF",
     "port.empty_title": "Belum Ada Proyek",
-    "port.empty_desc": "Tambahkan proyek, portofolio, atau karya Anda melalui Panel Admin.",
+    "port.empty_desc": "Daftar proyek dan karya pilihan akan ditampilkan di sini.",
 
     // Certificates Section
     "cert.tag": "Sertifikasi & Pelatihan",
@@ -120,21 +120,21 @@ const I18N = {
     "cert.btn_see_all": "Lihat Semua Sertifikat",
     "cert.btn_less": "Tampilkan Lebih Sedikit",
     "cert.empty_title": "Belum Ada Sertifikat",
-    "cert.empty_desc": "Tambahkan sertifikat melalui Admin Panel",
+    "cert.empty_desc": "Kredensial & sertifikat akan ditampilkan di sini",
 
     // Organizations Section
     "org.tag": "Pengalaman Organisasi",
     "org.title": "Leadership & Governance",
     "org.subtitle": "Rekam jejak kepemimpinan, komunitas, dan pengalaman organisasi.",
     "org.empty_title": "Belum Ada Pengalaman Organisasi",
-    "org.empty_desc": "Tambahkan riwayat organisasi dan kegiatan melalui Panel Admin.",
+    "org.empty_desc": "Riwayat organisasi dan kepemimpinan akan ditampilkan di sini.",
 
     // Achievements Section
     "ach.tag": "Penghargaan & Prestasi",
     "ach.title": "Honors & Achievements",
     "ach.subtitle": "Prestasi dan penghargaan kompetitif yang pernah diraih.",
     "ach.empty_title": "Belum Ada Prestasi",
-    "ach.empty_desc": "Tambahkan melalui Admin Panel",
+    "ach.empty_desc": "Penghargaan dan pencapaian akan ditampilkan di sini",
 
     // Skills Section
     "skills.tag": "Kompetensi Inti",
@@ -142,7 +142,7 @@ const I18N = {
     "skills.subtitle": "Penguasaan keahlian teknis dan kompetensi profesional.",
     "skills.tech_title": "Technical Skills",
     "skills.prof_title": "Professional & Soft Skills",
-    "skills.empty": "Tambahkan keahlian melalui Admin Panel",
+    "skills.empty": "Belum ada data keahlian",
 
     // Gallery Section
     "gal.tag": "Galeri Dokumentasi",
@@ -156,7 +156,7 @@ const I18N = {
     "cv.desc": "Dapatkan ringkasan kualifikasi akademik, pengalaman kerja, rekam jejak kepemimpinan, dan keahlian dalam format dokumen PDF resmi.",
     "cv.btn_download": "Unduh CV (PDF Resmi)",
     "cv.btn_preview": "Buka Preview PDF",
-    "cv.note": "Format A4 • Siap Diunggah Melalui Panel Admin",
+    "cv.note": "Format A4 Terverifikasi • ATS-Friendly • Siap Ditinjau Tim HRD & Rekruter",
 
     // Contact Section
     "contact.tag": "Hubungi Saya",
@@ -200,8 +200,8 @@ const I18N = {
     "hero.status": "Open to Professional Opportunities",
     "hero.greeting": "Professional Portfolio",
     "hero.title": "Professional Profile • Portfolio & CV",
-    "hero.edu": "Educational Background (Configure via Admin Panel)",
-    "hero.desc": "Welcome to Jery Andika's portfolio. Profile details, education, work experience, projects, certificates, and contact links can be configured via the Admin Panel.",
+    "hero.edu": "Portfolio & Professional Background",
+    "hero.desc": "Official portfolio of Jery Andika showcasing professional profile, education, experience, projects, and achievements.",
     "hero.btn_cv": "Download CV",
     "hero.btn_projects": "Explore Projects",
     "hero.btn_copy_email": "Copy Email",
@@ -222,20 +222,20 @@ const I18N = {
 
     // Trust Bar
     "trust.edu": "Education",
-    "trust.edu_sub": "Not set yet",
+    "trust.edu_sub": "Academic Background",
     "trust.exp": "Work Experience",
-    "trust.exp_sub": "Not set yet",
+    "trust.exp_sub": "Professional Track Record",
     "trust.cert": "Certifications",
-    "trust.cert_sub": "Add via Admin Panel",
+    "trust.cert_sub": "Credentials & Training",
     "trust.org": "Organizations",
-    "trust.org_sub": "Add via Admin Panel",
+    "trust.org_sub": "Leadership & Communities",
 
     // About Section
     "about.tag": "Professional Profile",
     "about.title": "About Me",
     "about.subtitle": "Personal biography, academic background, and core areas of expertise.",
-    "about.lead": "Jery Andika's profile description is currently set to the default template. Update your professional bio and portrait via the Admin Panel.",
-    "about.text": "All details in this section, including career interests, education, and contact metadata, can be updated anytime via the CMS dashboard.",
+    "about.lead": "Professional profile of Jery Andika.",
+    "about.text": "",
     "about.pillar1_title": "Integrity & Ethics",
     "about.pillar1_desc": "Committed to professionalism, accountability, and high standards of work.",
     "about.pillar2_title": "Analysis & Solutions",
@@ -262,7 +262,7 @@ const I18N = {
     "edu.courses_title": "Relevant Academic Coursework",
     "edu.sma_title": "High School (SMA / SMK)",
     "edu.sma_sub": "Major / Concentration",
-    "edu.sma_desc": "High school education details have not been added yet.",
+    "edu.sma_desc": "",
 
     // Professional Experience
     "exp.tag": "Career Journey",
@@ -274,8 +274,8 @@ const I18N = {
     "exp.role_meta": "Role: -",
     "exp.period_meta": "Period: -",
     "exp.loc_meta": "Location: -",
-    "exp.empty_title": "No Responsibilities Added Yet",
-    "exp.empty_desc": "Add work experience and job descriptions via the Admin Panel.",
+    "exp.empty_title": "No Experience Entries Yet",
+    "exp.empty_desc": "Work experience entries will appear in this section.",
     "exp.gallery_title": "Activity Documentation",
     "exp.btn_see_all": "View All Photos",
     "exp.btn_less": "Show Less",
@@ -288,7 +288,7 @@ const I18N = {
     "port.btn_details": "Project Details",
     "port.btn_pdf": "Document PDF",
     "port.empty_title": "No Projects Yet",
-    "port.empty_desc": "Add projects or featured works via the Admin Panel.",
+    "port.empty_desc": "Featured projects and work samples will appear here.",
 
     // Certificates Section
     "cert.tag": "Certifications & Training",
@@ -298,21 +298,21 @@ const I18N = {
     "cert.btn_see_all": "View All Certificates",
     "cert.btn_less": "Show Less",
     "cert.empty_title": "No Certificates Yet",
-    "cert.empty_desc": "Add certificates via Admin Panel",
+    "cert.empty_desc": "Certificates and credentials will appear here",
 
     // Organizations Section
     "org.tag": "Leadership & Service",
     "org.title": "Leadership & Governance",
     "org.subtitle": "Leadership track record, communities, and organizational experience.",
     "org.empty_title": "No Organizational Experience Yet",
-    "org.empty_desc": "Add organizational roles and activities via the Admin Panel.",
+    "org.empty_desc": "Organizational roles and activities will appear here.",
 
     // Achievements Section
     "ach.tag": "Recognition & Awards",
     "ach.title": "Honors & Achievements",
     "ach.subtitle": "Competitive awards and achievements earned.",
     "ach.empty_title": "No Achievements Yet",
-    "ach.empty_desc": "Add via Admin Panel",
+    "ach.empty_desc": "Awards and honors will appear here",
 
     // Skills Section
     "skills.tag": "Core Competencies",
@@ -320,7 +320,7 @@ const I18N = {
     "skills.subtitle": "Technical skills and professional competencies.",
     "skills.tech_title": "Technical Skills",
     "skills.prof_title": "Professional & Soft Skills",
-    "skills.empty": "Add skills via Admin Panel",
+    "skills.empty": "No skills listed yet",
 
     // Gallery Section
     "gal.tag": "Visual Journey",
@@ -334,7 +334,7 @@ const I18N = {
     "cv.desc": "Obtain a complete overview of academic qualifications, experience, leadership, and skills in an official PDF document.",
     "cv.btn_download": "Download CV (Official PDF)",
     "cv.btn_preview": "Open PDF Preview",
-    "cv.note": "A4 Format • Upload via Admin Panel",
+    "cv.note": "Verified A4 Format • ATS-Friendly • Ready for HR & Recruiter Review",
 
     // Contact Section
     "contact.tag": "Get in Touch",
@@ -560,7 +560,7 @@ document.addEventListener('DOMContentLoaded', () => {
       e.preventDefault();
       const email = window.currentPortfolioData?.contact?.email?.trim() || '';
       if (!email) {
-        showToast(currentLang === 'en' ? 'Email is not set yet in Admin Panel.' : 'Email belum diatur di Admin Panel.', 'info');
+        showToast(currentLang === 'en' ? 'Email is not available yet.' : 'Email belum tersedia.', 'info');
         return;
       }
       if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -774,8 +774,8 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!recipient) {
         showFormStatus(
           currentLang === 'en'
-            ? 'Recipient email has not been configured in the Admin Panel yet.'
-            : 'Email penerima belum diatur di Admin Panel.',
+            ? 'Recipient email is not available yet.'
+            : 'Email penerima belum tersedia.',
           'error'
         );
         return;
@@ -847,7 +847,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const rawWa = window.currentPortfolioData?.contact?.whatsapp?.trim() || '';
         const cleanWa = rawWa.replace(/[^0-9]/g, '');
         if (!cleanWa) {
-          showToast(currentLang === 'en' ? 'WhatsApp number is not set yet in Admin Panel.' : 'Nomor WhatsApp belum diatur di Admin Panel.', 'info');
+          showToast(currentLang === 'en' ? 'WhatsApp number is not available yet.' : 'Nomor WhatsApp belum tersedia.', 'info');
           return;
         }
         const intlWa = cleanWa.startsWith('0') ? '62' + cleanWa.slice(1) : cleanWa;
@@ -882,15 +882,165 @@ document.addEventListener('DOMContentLoaded', () => {
 // ============================================================
 // DYNAMIC DATA & LOGO SYNCHRONIZATION (CMS & Offline Fallback)
 // ============================================================
+const PLACEHOLDER_REGEX = /admin panel|panel admin|dashboard cms|configure via|default template|not been added yet|belum diisi|belum diatur|institution \/ university|major \/ field of study|high school \(sma \/ smk\)|major \/ concentration/i;
+
+function isBlankOrPlaceholder(val) {
+  if (val === null || val === undefined) return true;
+  const s = String(val).trim();
+  if (!s || s === '-' || s === '—') return true;
+  return PLACEHOLDER_REGEX.test(s);
+}
+
+function pickLangText(lang, enVal, idVal, fallbackVal = '') {
+  if (lang === 'en') {
+    if (!isBlankOrPlaceholder(enVal)) return String(enVal).trim();
+    if (!isBlankOrPlaceholder(idVal)) return String(idVal).trim();
+    return fallbackVal;
+  }
+  if (!isBlankOrPlaceholder(idVal)) return String(idVal).trim();
+  return fallbackVal;
+}
+
+function escapeHtmlStr(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function normalizeExperienceList(exp) {
+  if (!exp) return [];
+  if (Array.isArray(exp.items) && exp.items.length > 0) {
+    return exp.items.filter(item => item && (!isBlankOrPlaceholder(item.company) || !isBlankOrPlaceholder(item.position)));
+  }
+  if (!isBlankOrPlaceholder(exp.company) && exp.company !== 'Pengalaman Kerja / Magang') {
+    return [exp];
+  }
+  return [];
+}
+
+// Live PDF.js Preview State
+let cvPdfDoc = null;
+let cvPdfPage = 1;
+let cvPdfRendering = false;
+let cvPdfPendingPage = null;
+let cvPdfLoadedUrl = '';
+
+function showFallbackCvSheet(showSheet) {
+  const pdfViewer = document.getElementById('cv-pdf-viewer');
+  const sheetPreview = document.getElementById('cv-sheet-preview');
+  if (pdfViewer) pdfViewer.style.display = showSheet ? 'none' : 'flex';
+  if (sheetPreview) sheetPreview.style.display = showSheet ? 'flex' : 'none';
+}
+
+async function renderCvPdfPage(num) {
+  if (!cvPdfDoc) return;
+  if (cvPdfRendering) {
+    cvPdfPendingPage = num;
+    return;
+  }
+  cvPdfRendering = true;
+  try {
+    const page = await cvPdfDoc.getPage(num);
+    const canvas = document.getElementById('cv-pdf-canvas');
+    const wrap = canvas ? canvas.parentElement : null;
+    if (!canvas || !wrap) return;
+
+    const targetWidth = Math.max((wrap.clientWidth || 380), 320);
+    const unscaledViewport = page.getViewport({ scale: 1 });
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const cssScale = targetWidth / unscaledViewport.width;
+    const viewport = page.getViewport({ scale: cssScale * dpr });
+
+    const ctx = canvas.getContext('2d');
+    canvas.width = Math.floor(viewport.width);
+    canvas.height = Math.floor(viewport.height);
+    canvas.style.width = `${Math.floor(unscaledViewport.width * cssScale)}px`;
+    canvas.style.height = `${Math.floor(unscaledViewport.height * cssScale)}px`;
+
+    await page.render({ canvasContext: ctx, viewport }).promise;
+
+    const pageInfo = document.getElementById('cv-pdf-page-info');
+    const prevBtn = document.getElementById('cv-pdf-prev');
+    const nextBtn = document.getElementById('cv-pdf-next');
+    if (pageInfo) pageInfo.textContent = `${num} / ${cvPdfDoc.numPages}`;
+    if (prevBtn) prevBtn.disabled = num <= 1;
+    if (nextBtn) nextBtn.disabled = num >= cvPdfDoc.numPages;
+
+    const loadingEl = document.getElementById('cv-pdf-loading');
+    if (loadingEl) loadingEl.style.display = 'none';
+  } finally {
+    cvPdfRendering = false;
+    if (cvPdfPendingPage !== null) {
+      const next = cvPdfPendingPage;
+      cvPdfPendingPage = null;
+      renderCvPdfPage(next);
+    }
+  }
+}
+
+async function syncCvPdfPreview(cvPath) {
+  const loadingEl = document.getElementById('cv-pdf-loading');
+  if (!cvPath || typeof window.pdfjsLib === 'undefined') {
+    cvPdfDoc = null;
+    cvPdfLoadedUrl = '';
+    showFallbackCvSheet(true);
+    return;
+  }
+
+  if (cvPdfLoadedUrl === cvPath && cvPdfDoc) {
+    showFallbackCvSheet(false);
+    return;
+  }
+
+  showFallbackCvSheet(false);
+  if (loadingEl) loadingEl.style.display = 'flex';
+
+  try {
+    window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+    cvPdfDoc = await window.pdfjsLib.getDocument(cvPath).promise;
+    cvPdfLoadedUrl = cvPath;
+    cvPdfPage = 1;
+
+    const prevBtn = document.getElementById('cv-pdf-prev');
+    const nextBtn = document.getElementById('cv-pdf-next');
+    if (prevBtn) {
+      prevBtn.onclick = () => {
+        if (cvPdfPage > 1) {
+          cvPdfPage--;
+          renderCvPdfPage(cvPdfPage);
+        }
+      };
+    }
+    if (nextBtn) {
+      nextBtn.onclick = () => {
+        if (cvPdfDoc && cvPdfPage < cvPdfDoc.numPages) {
+          cvPdfPage++;
+          renderCvPdfPage(cvPdfPage);
+        }
+      };
+    }
+
+    await renderCvPdfPage(1);
+  } catch (err) {
+    cvPdfDoc = null;
+    cvPdfLoadedUrl = '';
+    showFallbackCvSheet(true);
+  }
+}
+
 async function syncPortfolioData() {
   let data = null;
+  const isLocalHost = (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
 
   try {
     const res = await fetch('assets/data.json?t=' + Date.now());
     if (res.ok) data = await res.json();
   } catch (e) {}
 
-  if (!data) {
+  if (!data && isLocalHost) {
     try {
       const res = await fetch('/api/data');
       if (res.ok) data = await res.json();
@@ -914,6 +1064,8 @@ async function syncPortfolioData() {
   const lang = localStorage.getItem('jery_portfolio_lang') || 'id';
   const dict = I18N[lang] || I18N['id'];
   const ownerName = (data.hero && data.hero.name) || (data.about && data.about.name) || 'Jery Andika';
+  const expList = normalizeExperienceList(data.experience);
+  const primaryExp = expList[0] || data.experience || {};
 
   // 1. Update Logo & Branding
   if (data.branding) {
@@ -948,7 +1100,7 @@ async function syncPortfolioData() {
   if (data.hero) {
     const greetingEl = document.querySelector('.hero-greeting');
     if (greetingEl) {
-      greetingEl.textContent = lang === 'en' ? (data.hero.greetingEn || dict['hero.greeting'] || data.hero.greeting) : (data.hero.greeting || dict['hero.greeting']);
+      greetingEl.textContent = pickLangText(lang, data.hero.greetingEn, data.hero.greeting, dict['hero.greeting']);
     }
     if (data.hero.name) {
       const heroNameEl = document.querySelector('.hero-name');
@@ -957,21 +1109,21 @@ async function syncPortfolioData() {
         if (parts.length > 1) {
           const first = parts.slice(0, -1).join(' ');
           const last = parts[parts.length - 1];
-          heroNameEl.innerHTML = `<span class="hero-name-first">${first}</span> <span class="hero-name-last hero-name-highlight">${last}</span>`;
+          heroNameEl.innerHTML = `<span class="hero-name-first">${escapeHtmlStr(first)}</span> <span class="hero-name-last hero-name-highlight">${escapeHtmlStr(last)}</span>`;
         } else {
-          heroNameEl.innerHTML = `<span class="hero-name-first hero-name-highlight">${data.hero.name}</span>`;
+          heroNameEl.innerHTML = `<span class="hero-name-first hero-name-highlight">${escapeHtmlStr(data.hero.name)}</span>`;
         }
       }
     }
     const heroTitleEl = document.querySelector('.hero-title-text');
     if (heroTitleEl) {
-      heroTitleEl.textContent = lang === 'en' ? (data.hero.titleEn || dict['hero.title'] || data.hero.title) : (data.hero.title || dict['hero.title']);
+      heroTitleEl.textContent = pickLangText(lang, data.hero.titleEn, data.hero.title, dict['hero.title']);
     }
     const heroEduEl = document.getElementById('hero-edu-text');
     const heroEduRow = document.getElementById('hero-education-row');
-    const eduText = lang === 'en' ? (data.hero.educationEn || data.hero.education || '') : (data.hero.education || '');
+    const eduText = pickLangText(lang, data.hero.educationEn, data.hero.education, '');
     if (heroEduEl && heroEduRow) {
-      if (eduText.trim() !== '') {
+      if (eduText) {
         heroEduRow.style.display = 'inline-flex';
         heroEduEl.textContent = eduText;
       } else {
@@ -980,7 +1132,7 @@ async function syncPortfolioData() {
     }
     const heroDescEl = document.querySelector('.hero-description');
     if (heroDescEl) {
-      heroDescEl.textContent = lang === 'en' ? (data.hero.descriptionEn || dict['hero.desc'] || data.hero.description) : (data.hero.description || dict['hero.desc']);
+      heroDescEl.textContent = pickLangText(lang, data.hero.descriptionEn, data.hero.description, dict['hero.desc']);
     }
     if (data.hero.portraitImage) {
       const el = document.querySelector('.hero-portrait-img');
@@ -996,10 +1148,15 @@ async function syncPortfolioData() {
   const statProjNum = document.getElementById('stat-proj-num');
   const statAwardNum = document.getElementById('stat-award-num');
 
-  if (statDegreeNum && data.education?.degree && data.education.degree !== '-') statDegreeNum.textContent = data.education.degree;
-  if (statDegreeDesc && data.education?.institution && data.education.institution !== '-') statDegreeDesc.textContent = data.education.institution;
-  if (statExpNum && data.experience?.period && data.experience.period !== '-') statExpNum.textContent = data.experience.period;
-  if (statExpDesc && data.experience?.company) statExpDesc.textContent = data.experience.company;
+  if (statDegreeNum && !isBlankOrPlaceholder(data.education?.degree)) statDegreeNum.textContent = data.education.degree;
+  if (statDegreeDesc && !isBlankOrPlaceholder(data.education?.institution)) statDegreeDesc.textContent = data.education.institution;
+  if (statExpNum) {
+    if (expList.length > 1) statExpNum.textContent = `${expList.length}`;
+    else if (!isBlankOrPlaceholder(primaryExp.period)) statExpNum.textContent = primaryExp.period;
+  }
+  if (statExpDesc && !isBlankOrPlaceholder(primaryExp.company) && primaryExp.company !== 'Pengalaman Kerja / Magang') {
+    statExpDesc.textContent = expList.length > 1 ? expList.map(e => e.company).filter(Boolean).slice(0, 2).join(' • ') : primaryExp.company;
+  }
   if (statProjNum) statProjNum.textContent = String((data.projects || []).length);
   if (statAwardNum) statAwardNum.textContent = String((data.certificates || []).length + (data.achievements || []).length);
 
@@ -1007,8 +1164,10 @@ async function syncPortfolioData() {
   const trustExp = document.getElementById('trust-exp-sub');
   const trustCert = document.getElementById('trust-cert-sub');
   const trustOrg = document.getElementById('trust-org-sub');
-  if (trustEdu && data.education?.institution && data.education.institution !== '-') trustEdu.textContent = data.education.institution;
-  if (trustExp && data.experience?.company && data.experience.company !== 'Pengalaman Kerja / Magang') trustExp.textContent = data.experience.company;
+  if (trustEdu && !isBlankOrPlaceholder(data.education?.institution)) trustEdu.textContent = data.education.institution;
+  if (trustExp && !isBlankOrPlaceholder(primaryExp.company) && primaryExp.company !== 'Pengalaman Kerja / Magang') {
+    trustExp.textContent = expList.length > 1 ? `${expList.length} ${lang === 'en' ? 'Experiences' : 'Pengalaman'}` : primaryExp.company;
+  }
   if (trustCert && (data.certificates || []).length > 0) trustCert.textContent = `${data.certificates.length} ${lang === 'en' ? 'Certificates' : 'Sertifikat'}`;
   if (trustOrg && (data.organizations || []).length > 0) trustOrg.textContent = `${data.organizations.length} ${lang === 'en' ? 'Organizations' : 'Organisasi'}`;
 
@@ -1016,7 +1175,18 @@ async function syncPortfolioData() {
   if (data.about) {
     const aboutLeadEl = document.querySelector('.about-intro-lead');
     if (aboutLeadEl) {
-      aboutLeadEl.textContent = lang === 'en' ? (data.about.introEn || dict['about.lead'] || data.about.intro) : (data.about.intro || dict['about.lead']);
+      aboutLeadEl.textContent = pickLangText(lang, data.about.introEn, data.about.intro, dict['about.lead']);
+    }
+    const aboutExtraEl = document.getElementById('about-extra-text');
+    if (aboutExtraEl) {
+      const extraBio = pickLangText(lang, data.about.summaryEn, data.about.summary, '');
+      if (extraBio) {
+        aboutExtraEl.textContent = extraBio;
+        aboutExtraEl.style.display = 'block';
+      } else {
+        aboutExtraEl.textContent = '';
+        aboutExtraEl.style.display = 'none';
+      }
     }
     if (data.about.aboutImage) {
       const el = document.querySelector('.about-portrait-img');
@@ -1033,12 +1203,12 @@ async function syncPortfolioData() {
     if (aboutName) aboutName.textContent = data.about.name || ownerName;
     if (aboutCapName) aboutCapName.textContent = data.about.name || ownerName;
     if (aboutCapSub) aboutCapSub.textContent = (data.branding && data.branding.logoSub) || 'Portfolio & CV';
-    if (aboutEdu) aboutEdu.textContent = (lang === 'en' ? data.about.educationEn : data.about.education) || data.about.education || '-';
-    if (aboutInst) aboutInst.textContent = data.about.institution || '-';
+    if (aboutEdu) aboutEdu.textContent = pickLangText(lang, data.about.educationEn, data.about.education, '-');
+    if (aboutInst) aboutInst.textContent = !isBlankOrPlaceholder(data.about.institution) ? data.about.institution : '-';
     if (aboutLoc) {
-      const loc = data.about.location || data.contact?.location || '-';
-      aboutLoc.textContent = loc;
-      if (loc && loc !== '-') {
+      const loc = (!isBlankOrPlaceholder(data.about.location) ? data.about.location : (!isBlankOrPlaceholder(data.contact?.location) ? data.contact.location : ''));
+      aboutLoc.textContent = loc || '-';
+      if (loc) {
         aboutLoc.href = `https://maps.google.com/?q=${encodeURIComponent(loc)}`;
         aboutLoc.target = '_blank';
       } else {
@@ -1052,119 +1222,218 @@ async function syncPortfolioData() {
         aboutEmail.textContent = em;
         aboutEmail.href = `mailto:${em}`;
       } else {
-        aboutEmail.textContent = lang === 'en' ? 'Not set yet' : 'Belum diatur';
+        aboutEmail.textContent = '-';
         aboutEmail.href = '#contact';
       }
     }
 
-    const interestsList = lang === 'en' ? (data.about.interestsEn || data.about.interests) : data.about.interests;
+    const interestsRaw = (lang === 'en' && Array.isArray(data.about.interestsEn) && data.about.interestsEn.length > 0)
+      ? data.about.interestsEn
+      : (data.about.interests || []);
+    const interestsBlock = document.getElementById('about-interests-block');
     const interestContainer = document.querySelector('.interest-tags');
     if (interestContainer) {
-      if (Array.isArray(interestsList) && interestsList.length > 0) {
-        interestContainer.innerHTML = interestsList.map(item => `<span class="interest-tag">${item}</span>`).join('');
+      if (Array.isArray(interestsRaw) && interestsRaw.length > 0) {
+        if (interestsBlock) interestsBlock.style.display = 'block';
+        interestContainer.innerHTML = interestsRaw.map(item => `<span class="interest-tag">${escapeHtmlStr(item)}</span>`).join('');
       } else {
-        interestContainer.innerHTML = `<span class="interest-tag">${lang === 'en' ? 'Add interests via Admin Panel' : 'Tambahkan minat melalui Admin Panel'}</span>`;
+        if (interestsBlock) interestsBlock.style.display = 'none';
+        interestContainer.innerHTML = '';
       }
     }
   }
 
-  // 3b. Update Education Section
-  if (data.education) {
-    const pnlTitle = document.querySelector('.timeline-item:not(.timeline-secondary) h3');
-    if (pnlTitle) pnlTitle.textContent = (lang === 'en' ? (data.education.institutionEn || data.education.institution) : data.education.institution) || '-';
+  // 3b. Update Education Section (Supports address, period, GPA & multiple entries)
+  const eduTimeline = document.getElementById('education-timeline') || document.querySelector('.education-timeline');
+  if (eduTimeline && data.education) {
+    const edu = data.education;
+    const cardsHtml = [];
 
-    const pnlDegree = document.querySelector('.timeline-item:not(.timeline-secondary) .timeline-subtitle');
-    if (pnlDegree) {
-      pnlDegree.textContent = (lang === 'en' ? (data.education.majorEn || data.education.major) : data.education.major) || '-';
+    const inst = pickLangText(lang, edu.institutionEn, edu.institution, '');
+    const major = pickLangText(lang, edu.majorEn, edu.major, '');
+    const degree = pickLangText(lang, edu.degreeEn, edu.degree, '');
+    const dept = pickLangText(lang, edu.departmentEn, edu.department, '');
+    const loc = pickLangText(lang, edu.locationEn, edu.location, '');
+    const period = !isBlankOrPlaceholder(edu.period) ? edu.period.trim() : '';
+    const gpa = !isBlankOrPlaceholder(edu.gpa) ? edu.gpa.trim() : '';
+    const desc = pickLangText(lang, edu.descriptionEn, edu.description, '');
+    const subjList = (lang === 'en' && Array.isArray(edu.subjectsEn) && edu.subjectsEn.length > 0) ? edu.subjectsEn : (edu.subjects || []);
+
+    if (inst || major || degree) {
+      const metaItems = [];
+      if (dept) metaItems.push(`<span><i data-lucide="building"></i> ${escapeHtmlStr(dept)}</span>`);
+      if (loc) metaItems.push(`<span><i data-lucide="map-pin"></i> ${escapeHtmlStr(loc)}</span>`);
+      if (period) metaItems.push(`<span><i data-lucide="calendar"></i> ${escapeHtmlStr(period)}</span>`);
+      if (gpa) metaItems.push(`<span><i data-lucide="award"></i> ${escapeHtmlStr(gpa)}</span>`);
+
+      cardsHtml.push(`
+        <div class="timeline-item reveal revealed">
+          <div class="timeline-marker"><i data-lucide="graduation-cap"></i></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>${escapeHtmlStr(inst || '-')}</h3>
+                ${major ? `<p class="timeline-subtitle">${escapeHtmlStr(major)}</p>` : ''}
+              </div>
+              ${degree ? `<span class="timeline-badge">${escapeHtmlStr(degree)}</span>` : ''}
+            </div>
+            ${metaItems.length ? `<div class="timeline-meta">${metaItems.join('')}</div>` : ''}
+            ${desc ? `<p style="font-size:14px; color:var(--text-body); line-height:1.6; margin-bottom:14px;">${escapeHtmlStr(desc)}</p>` : ''}
+            ${Array.isArray(subjList) && subjList.length > 0 ? `
+              <div class="timeline-subjects">
+                <h4>${escapeHtmlStr(dict['edu.courses_title'])}</h4>
+                <div class="subject-tags">${subjList.map(s => `<span class="subject-tag">${escapeHtmlStr(s)}</span>`).join('')}</div>
+              </div>
+            ` : ''}
+          </div>
+        </div>
+      `);
     }
 
-    const pnlBadge = document.querySelector('.timeline-item:not(.timeline-secondary) .timeline-badge');
-    if (pnlBadge) pnlBadge.textContent = (lang === 'en' ? (data.education.degreeEn || data.education.degree) : data.education.degree) || '-';
+    if (Array.isArray(edu.extra)) {
+      edu.extra.forEach(item => {
+        if (!item) return;
+        const eInst = pickLangText(lang, item.institutionEn, item.institution, '');
+        const eMajor = pickLangText(lang, item.majorEn, item.major, '');
+        const eDegree = pickLangText(lang, item.degreeEn, item.degree, '');
+        const eDept = pickLangText(lang, item.departmentEn, item.department, '');
+        const eLoc = pickLangText(lang, item.locationEn, item.location, '');
+        const ePer = !isBlankOrPlaceholder(item.period) ? item.period.trim() : '';
+        const eDesc = pickLangText(lang, item.descriptionEn, item.description, '');
+        if (!eInst && !eMajor) return;
 
-    const pnlDept = document.querySelector('[data-i18n="edu.pnl_dept"]');
-    if (pnlDept) pnlDept.textContent = (lang === 'en' ? (data.education.departmentEn || data.education.department) : data.education.department) || '-';
+        const metaItems = [];
+        if (eDept) metaItems.push(`<span><i data-lucide="building"></i> ${escapeHtmlStr(eDept)}</span>`);
+        if (eLoc) metaItems.push(`<span><i data-lucide="map-pin"></i> ${escapeHtmlStr(eLoc)}</span>`);
+        if (ePer) metaItems.push(`<span><i data-lucide="calendar"></i> ${escapeHtmlStr(ePer)}</span>`);
 
-    const pnlPeriod = document.getElementById('edu-primary-period');
-    if (pnlPeriod) pnlPeriod.textContent = data.education.period || '-';
-
-    const subjList = lang === 'en' ? (data.education.subjectsEn || data.education.subjects) : data.education.subjects;
-    const subjContainer = document.querySelector('.subject-tags');
-    if (subjContainer) {
-      if (Array.isArray(subjList) && subjList.length > 0) {
-        subjContainer.innerHTML = subjList.map(s => `<span class="subject-tag">${s}</span>`).join('');
-      } else {
-        subjContainer.innerHTML = `<span class="subject-tag">${lang === 'en' ? 'Add coursework via Admin Panel' : 'Tambahkan mata kuliah melalui Admin Panel'}</span>`;
-      }
-    }
-
-    const sma = data.education.sma || {};
-    const smaTitle = document.getElementById('edu-sma-title');
-    if (smaTitle) smaTitle.textContent = (lang === 'en' ? (sma.schoolEn || sma.school) : sma.school) || dict['edu.sma_title'];
-    const smaSub = document.getElementById('edu-sma-sub');
-    if (smaSub) smaSub.textContent = (lang === 'en' ? (sma.majorEn || sma.major) : sma.major) || dict['edu.sma_sub'];
-    const smaPeriod = document.getElementById('edu-sma-period');
-    if (smaPeriod) smaPeriod.textContent = sma.period || '-';
-    const smaCity = document.getElementById('edu-sma-city');
-    if (smaCity) smaCity.innerHTML = `<i data-lucide="map-pin"></i> ${(lang === 'en' ? (sma.cityEn || sma.city) : sma.city) || '-'}`;
-    const smaAct = document.getElementById('edu-sma-activities');
-    if (smaAct) smaAct.innerHTML = `<i data-lucide="trophy"></i> ${(lang === 'en' ? (sma.activitiesEn || sma.activities) : sma.activities) || '-'}`;
-    const smaDesc = document.getElementById('edu-sma-desc');
-    if (smaDesc) smaDesc.textContent = (lang === 'en' ? (sma.descriptionEn || sma.description) : sma.description) || dict['edu.sma_desc'];
-  }
-
-  // 3c. Update Professional Experience Section
-  if (data.experience) {
-    const compEl = document.querySelector('[data-i18n="exp.company"]');
-    if (compEl) compEl.textContent = data.experience.company || dict['exp.company'];
-
-    const branchEl = document.querySelector('[data-i18n="exp.branch"]');
-    if (branchEl) branchEl.textContent = (lang === 'en' ? (data.experience.branchEn || data.experience.branch) : data.experience.branch) || '-';
-
-    const badgeEl = document.querySelector('[data-i18n="exp.badge"]');
-    if (badgeEl) badgeEl.textContent = (lang === 'en' ? (data.experience.badgeEn || data.experience.badge) : data.experience.badge) || 'Experience';
-
-    const roleMeta = document.querySelector('[data-i18n="exp.role_meta"]');
-    if (roleMeta) {
-      const pos = lang === 'en' ? (data.experience.positionEn || data.experience.position || '-') : (data.experience.position || '-');
-      roleMeta.textContent = lang === 'en' ? `Role: ${pos}` : `Posisi: ${pos}`;
-    }
-
-    const periodMeta = document.querySelector('[data-i18n="exp.period_meta"]');
-    if (periodMeta) {
-      const per = lang === 'en' ? (data.experience.periodEn || data.experience.period || '-') : (data.experience.period || '-');
-      periodMeta.textContent = lang === 'en' ? `Period: ${per}` : `Periode: ${per}`;
-    }
-
-    const expLocMeta = document.getElementById('exp-loc-meta');
-    if (expLocMeta) {
-      const loc = data.contact?.location || '-';
-      expLocMeta.textContent = lang === 'en' ? `Location: ${loc}` : `Lokasi: ${loc}`;
-    }
-
-    const respList = lang === 'en' ? (data.experience.responsibilitiesEn || data.experience.responsibilities) : data.experience.responsibilities;
-    const dutiesGrid = document.getElementById('exp-duties-grid');
-    if (dutiesGrid) {
-      if (Array.isArray(respList) && respList.length > 0) {
-        dutiesGrid.innerHTML = respList.map((resp, idx) => `
-          <div class="duty-item">
-            <i data-lucide="check-circle-2"></i>
-            <div>
-              <strong style="color:var(--text-main); font-size:14px; display:block; margin-bottom:4px;">${lang === 'en' ? `Responsibility #${idx + 1}` : `Tanggung Jawab #${idx + 1}`}</strong>
-              <p>${resp}</p>
+        cardsHtml.push(`
+          <div class="timeline-item reveal revealed">
+            <div class="timeline-marker"><i data-lucide="graduation-cap"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <h3>${escapeHtmlStr(eInst || '-')}</h3>
+                  ${eMajor ? `<p class="timeline-subtitle">${escapeHtmlStr(eMajor)}</p>` : ''}
+                </div>
+                ${eDegree ? `<span class="timeline-badge">${escapeHtmlStr(eDegree)}</span>` : ''}
+              </div>
+              ${metaItems.length ? `<div class="timeline-meta">${metaItems.join('')}</div>` : ''}
+              ${eDesc ? `<p style="font-size:14px; color:var(--text-body); line-height:1.6;">${escapeHtmlStr(eDesc)}</p>` : ''}
             </div>
           </div>
-        `).join('');
-      } else {
-        dutiesGrid.innerHTML = `
-          <div class="duty-item">
-            <i data-lucide="clipboard-list"></i>
-            <div>
-              <strong style="color:var(--text-main); font-size:14px; display:block; margin-bottom:4px;">${dict['exp.empty_title']}</strong>
-              <p>${dict['exp.empty_desc']}</p>
+        `);
+      });
+    }
+
+    const sma = edu.sma || {};
+    const smaSchool = pickLangText(lang, sma.schoolEn, sma.school, '');
+    const smaMajor = pickLangText(lang, sma.majorEn, sma.major, '');
+    const smaPeriod = !isBlankOrPlaceholder(sma.period) ? sma.period.trim() : '';
+    const smaCity = pickLangText(lang, sma.cityEn, sma.city, '');
+    const smaAct = pickLangText(lang, sma.activitiesEn, sma.activities, '');
+    const smaDesc = pickLangText(lang, sma.descriptionEn, sma.description, '');
+
+    if (smaSchool || smaMajor) {
+      const smaMeta = [];
+      if (smaCity) smaMeta.push(`<span><i data-lucide="map-pin"></i> ${escapeHtmlStr(smaCity)}</span>`);
+      if (smaAct) smaMeta.push(`<span><i data-lucide="trophy"></i> ${escapeHtmlStr(smaAct)}</span>`);
+
+      cardsHtml.push(`
+        <div class="timeline-item timeline-secondary reveal revealed">
+          <div class="timeline-marker"><i data-lucide="school"></i></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 id="edu-sma-title">${escapeHtmlStr(smaSchool || dict['edu.sma_title'])}</h3>
+                ${smaMajor ? `<p id="edu-sma-sub" class="timeline-subtitle">${escapeHtmlStr(smaMajor)}</p>` : ''}
+              </div>
+              ${smaPeriod ? `<span id="edu-sma-period" class="timeline-badge" style="background:var(--bg-subtle); color:var(--text-muted); border-color:var(--border-subtle);">${escapeHtmlStr(smaPeriod)}</span>` : ''}
+            </div>
+            ${smaMeta.length ? `<div class="timeline-meta">${smaMeta.join('')}</div>` : ''}
+            ${smaDesc ? `<p id="edu-sma-desc" style="font-size:14px; color:var(--text-body); line-height:1.6;">${escapeHtmlStr(smaDesc)}</p>` : ''}
+          </div>
+        </div>
+      `);
+    }
+
+    if (cardsHtml.length > 0) {
+      eduTimeline.innerHTML = cardsHtml.join('');
+    }
+  }
+
+  // 3c. Update Professional Experience Section (Supports multiple work experiences)
+  const expContainer = document.getElementById('experience-list');
+  if (expContainer) {
+    if (expList.length > 0) {
+      expContainer.innerHTML = expList.map(exp => {
+        const company = escapeHtmlStr(exp.company || dict['exp.company']);
+        const branch = pickLangText(lang, exp.branchEn, exp.branch, '');
+        const badge = pickLangText(lang, exp.badgeEn, exp.badge, 'Experience');
+        const position = pickLangText(lang, exp.positionEn, exp.position, '');
+        const period = pickLangText(lang, exp.periodEn, exp.period, '');
+        const expLoc = pickLangText(lang, exp.locationEn, exp.location, branch);
+        const resps = (lang === 'en' && Array.isArray(exp.responsibilitiesEn) && exp.responsibilitiesEn.length > 0)
+          ? exp.responsibilitiesEn
+          : (exp.responsibilities || []);
+
+        const metaParts = [];
+        if (position) metaParts.push(`<span><i data-lucide="user-check"></i> ${lang === 'en' ? 'Role' : 'Posisi'}: ${escapeHtmlStr(position)}</span>`);
+        if (period) metaParts.push(`<span><i data-lucide="calendar"></i> ${lang === 'en' ? 'Period' : 'Periode'}: ${escapeHtmlStr(period)}</span>`);
+        if (expLoc) metaParts.push(`<span><i data-lucide="map-pin"></i> ${lang === 'en' ? 'Location' : 'Lokasi'}: ${escapeHtmlStr(expLoc)}</span>`);
+
+        return `
+          <div class="experience-card reveal revealed">
+            <div class="experience-header">
+              <div class="company-logo-badge"><i data-lucide="landmark"></i></div>
+              <div class="company-info">
+                <h3>${company}</h3>
+                ${branch ? `<p class="company-branch"><span>${escapeHtmlStr(branch)}</span></p>` : ''}
+              </div>
+              <span class="experience-badge"><i data-lucide="shield-check" style="width:13px;height:13px;display:inline-block;vertical-align:middle;"></i> <span>${escapeHtmlStr(badge)}</span></span>
+            </div>
+            <div class="experience-details">
+              ${metaParts.length ? `<div class="experience-meta">${metaParts.join('')}</div>` : ''}
+              ${Array.isArray(resps) && resps.length > 0 ? `
+                <div class="duties-grid">
+                  ${resps.map((resp, idx) => `
+                    <div class="duty-item">
+                      <i data-lucide="check-circle-2"></i>
+                      <div>
+                        <strong style="color:var(--text-main); font-size:14px; display:block; margin-bottom:4px;">${lang === 'en' ? `Responsibility #${idx + 1}` : `Tanggung Jawab #${idx + 1}`}</strong>
+                        <p>${escapeHtmlStr(resp)}</p>
+                      </div>
+                    </div>
+                  `).join('')}
+                </div>
+              ` : ''}
             </div>
           </div>
         `;
-      }
+      }).join('');
+    } else {
+      expContainer.innerHTML = `
+        <div class="experience-card reveal revealed">
+          <div class="experience-header">
+            <div class="company-logo-badge"><i data-lucide="landmark"></i></div>
+            <div class="company-info">
+              <h3>${escapeHtmlStr(dict['exp.company'])}</h3>
+            </div>
+            <span class="experience-badge">${escapeHtmlStr(dict['exp.badge'])}</span>
+          </div>
+          <div class="experience-details">
+            <div class="duties-grid">
+              <div class="duty-item">
+                <i data-lucide="clipboard-list"></i>
+                <div>
+                  <strong style="color:var(--text-main); font-size:14px; display:block; margin-bottom:4px;">${escapeHtmlStr(dict['exp.empty_title'])}</strong>
+                  <p>${escapeHtmlStr(dict['exp.empty_desc'])}</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
     }
   }
 
@@ -1387,18 +1656,20 @@ async function syncPortfolioData() {
   }
 
   // 6. Update Experience Activities
+  const expGalCard = document.getElementById('experience-gallery-card');
   const expGal = document.getElementById('exp-gallery-grid');
   const expWrapper = document.getElementById('exp-expand-wrapper');
   const expBtn = document.getElementById('btn-toggle-exp-gallery');
   if (expGal) {
     const acts = data.experience?.activities || [];
     if (acts.length > 0) {
+      if (expGalCard) expGalCard.style.display = 'block';
       const expLimit = 4;
       expGal.innerHTML = acts.map((act, idx) => {
         const isExtra = idx >= expLimit;
         return `
-          <div class="gallery-item ${isExtra ? 'item-extra-exp item-extra-hidden' : ''}" data-caption="${act.caption || act.title || ''}">
-            <img src="${act.image || 'assets/img/activity-1.svg'}" alt="${act.title || 'Aktivitas'}">
+          <div class="gallery-item ${isExtra ? 'item-extra-exp item-extra-hidden' : ''}" data-caption="${escapeHtmlStr(act.caption || act.title || '')}">
+            <img src="${act.image || 'assets/img/activity-1.svg'}" alt="${escapeHtmlStr(act.title || 'Aktivitas')}">
             <div class="gallery-item-overlay"><i data-lucide="maximize-2"></i></div>
           </div>
         `;
@@ -1424,12 +1695,8 @@ async function syncPortfolioData() {
         }
       }
     } else {
-      expGal.innerHTML = `
-        <div class="gallery-item" data-caption="${lang === 'en' ? 'Add activity photos via Admin Panel' : 'Tambahkan foto dokumentasi aktivitas melalui Admin Panel'}">
-          <img src="assets/img/activity-1.svg" alt="Activity Placeholder">
-          <div class="gallery-item-overlay"><i data-lucide="maximize-2"></i></div>
-        </div>
-      `;
+      if (expGalCard) expGalCard.style.display = 'none';
+      expGal.innerHTML = '';
       if (expWrapper) expWrapper.style.display = 'none';
     }
   }
@@ -1445,9 +1712,9 @@ async function syncPortfolioData() {
       galleryGrid.innerHTML = items.map((g, idx) => {
         const isExtra = idx >= galLimit;
         return `
-          <div class="gallery-masonry-item ${isExtra ? 'item-extra-gallery item-extra-hidden' : ''}" data-caption="${g.caption || g.title || ''}">
-            <img src="${g.image || 'assets/img/gal-1.svg'}" alt="${g.title || ownerName}">
-            <div class="gallery-overlay"><span>${g.title || g.caption || ''}</span></div>
+          <div class="gallery-masonry-item ${isExtra ? 'item-extra-gallery item-extra-hidden' : ''}" data-caption="${escapeHtmlStr(g.caption || g.title || '')}">
+            <img src="${g.image || 'assets/img/gal-1.svg'}" alt="${escapeHtmlStr(g.title || ownerName)}">
+            <div class="gallery-overlay"><span>${escapeHtmlStr(g.title || g.caption || '')}</span></div>
           </div>
         `;
       }).join('');
@@ -1473,16 +1740,16 @@ async function syncPortfolioData() {
       }
     } else {
       galleryGrid.innerHTML = `
-        <div class="gallery-masonry-item" data-caption="${lang === 'en' ? 'Add gallery photos via Admin Panel' : 'Tambahkan foto dokumentasi galeri melalui Admin Panel'}">
-          <img src="assets/img/gal-1.svg" alt="Gallery Placeholder">
-          <div class="gallery-overlay"><span>Gallery Placeholder</span></div>
+        <div class="gallery-masonry-item" data-caption="${escapeHtmlStr(ownerName)}">
+          <img src="assets/img/gal-1.svg" alt="${escapeHtmlStr(ownerName)}">
+          <div class="gallery-overlay"><span>${escapeHtmlStr(ownerName)}</span></div>
         </div>
       `;
       if (galWrapper) galWrapper.style.display = 'none';
     }
   }
 
-  // 8. Update CV Download Links & Preview Sheet
+  // 8. Update CV Download Links & Preview (Real PDF Canvas + Synced Sheet Fallback)
   const cvPath = data.cv?.pdfPath || data.cv?.pdfUrl || '';
   document.querySelectorAll('.cv-download-link').forEach(a => {
     if (cvPath) {
@@ -1494,7 +1761,7 @@ async function syncPortfolioData() {
       a.removeAttribute('download');
       a.onclick = (e) => {
         e.preventDefault();
-        showToast(lang === 'en' ? 'CV PDF has not been uploaded via Admin Panel yet.' : 'Dokumen CV PDF belum diunggah melalui Admin Panel.', 'info');
+        showToast(lang === 'en' ? 'CV PDF document is not available yet.' : 'Dokumen CV PDF belum tersedia.', 'info');
       };
     }
   });
@@ -1508,7 +1775,7 @@ async function syncPortfolioData() {
       a.removeAttribute('target');
       a.onclick = (e) => {
         e.preventDefault();
-        showToast(lang === 'en' ? 'CV PDF has not been uploaded via Admin Panel yet.' : 'Dokumen CV PDF belum diunggah melalui Admin Panel.', 'info');
+        showToast(lang === 'en' ? 'CV PDF document is not available yet.' : 'Dokumen CV PDF belum tersedia.', 'info');
       };
     }
   });
@@ -1518,25 +1785,46 @@ async function syncPortfolioData() {
   const cvProfile = document.getElementById('cv-sheet-profile');
   const cvEduInst = document.getElementById('cv-sheet-edu-inst');
   const cvEduSub = document.getElementById('cv-sheet-edu-sub');
-  const cvExpComp = document.getElementById('cv-sheet-exp-comp');
-  const cvExpSub = document.getElementById('cv-sheet-exp-sub');
+  const cvExpListEl = document.getElementById('cv-sheet-exp-list');
+  const cvSkillsSec = document.getElementById('cv-sheet-skills-section');
   const cvSkillsSub = document.getElementById('cv-sheet-skills-sub');
 
   if (cvName) cvName.textContent = ownerName.toUpperCase();
-  if (cvTag) cvTag.textContent = ((lang === 'en' ? data.hero?.titleEn : data.hero?.title) || 'PORTFOLIO & CURRICULUM VITAE').toUpperCase();
-  if (cvProfile) cvProfile.textContent = (lang === 'en' ? data.about?.introEn : data.about?.intro) || dict['about.lead'];
-  if (cvEduInst) cvEduInst.textContent = data.education?.institution || '-';
-  if (cvEduSub) cvEduSub.textContent = `${data.education?.degree || ''} ${data.education?.major || ''}`.trim() || '-';
-  if (cvExpComp) cvExpComp.textContent = data.experience?.company || '-';
-  if (cvExpSub) cvExpSub.textContent = `${data.experience?.position || ''} ${data.experience?.period && data.experience.period !== '-' ? '• ' + data.experience.period : ''}`.trim() || '-';
-  if (cvSkillsSub) {
-    const allSkills = [...(data.skills?.technical || []), ...(data.skills?.professional || [])];
-    cvSkillsSub.textContent = allSkills.length > 0 ? allSkills.slice(0, 5).join(' • ') : (lang === 'en' ? 'No data added yet' : 'Belum ada data ditambahkan');
+  if (cvTag) cvTag.textContent = pickLangText(lang, data.hero?.titleEn, data.hero?.title, 'PORTFOLIO & CURRICULUM VITAE').toUpperCase();
+  if (cvProfile) cvProfile.textContent = pickLangText(lang, data.about?.introEn, data.about?.intro, dict['about.lead']);
+  if (cvEduInst) cvEduInst.textContent = !isBlankOrPlaceholder(data.education?.institution) ? data.education.institution : '-';
+  if (cvEduSub) {
+    const eduLine = [data.education?.degree, data.education?.major, !isBlankOrPlaceholder(data.education?.period) ? data.education.period : '']
+      .filter(Boolean).join(' • ');
+    cvEduSub.textContent = eduLine || '-';
   }
+  if (cvExpListEl) {
+    const validExps = expList.filter(e => !isBlankOrPlaceholder(e.company) || !isBlankOrPlaceholder(e.position));
+    if (validExps.length > 0) {
+      cvExpListEl.innerHTML = validExps.map((e, i) => `
+        <p class="cv-sheet-main"${i > 0 ? ' style="margin-top:6px;"' : ''}>${escapeHtmlStr(e.company || '-')}</p>
+        <p class="cv-sheet-sub">${escapeHtmlStr([e.position, !isBlankOrPlaceholder(e.period) ? e.period : ''].filter(Boolean).join(' • ') || '-')}</p>
+      `).join('');
+    } else {
+      cvExpListEl.innerHTML = '<p class="cv-sheet-main">-</p><p class="cv-sheet-sub">-</p>';
+    }
+  }
+  if (cvSkillsSub) {
+    const allSkills = [...(data.skills?.technical || []), ...(data.skills?.professional || []), ...(data.about?.interests || [])];
+    if (allSkills.length > 0) {
+      if (cvSkillsSec) cvSkillsSec.style.display = 'block';
+      cvSkillsSub.textContent = allSkills.slice(0, 8).join(' • ');
+    } else {
+      if (cvSkillsSec) cvSkillsSec.style.display = 'none';
+      cvSkillsSub.textContent = '';
+    }
+  }
+
+  syncCvPdfPreview(cvPath);
 
   // 9. Update Contact Links
   if (data.contact) {
-    const notSet = lang === 'en' ? 'Not set yet' : 'Belum diatur';
+    const notSet = '-';
     const cEmail = document.getElementById('contact-email-link');
     const fEmail = document.getElementById('footer-email-link');
     if (data.contact.email) {
